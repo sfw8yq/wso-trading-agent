@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "created_at": "2026-10-29T07:33:18+00:00",
- "updated_at": "2026-12-02T17:00:22+00:00",
+ "updated_at": "2026-12-03T15:35:40+00:00",
  "settings": {
   "trading_capital": 10000.0,
   "paper_mode": true,
@@ -77,6 +77,11 @@
    },
    {
     "date": "2026-12-02",
+    "equity": 10000.0,
+    "cash": 10000.0
+   },
+   {
+    "date": "2026-12-03",
     "equity": 10000.0,
     "cash": 10000.0
    }
@@ -1602,6 +1607,15 @@
     "sent": false,
     "error": "notifications off or no recipients"
    }
+  },
+  {
+   "at": "2026-12-03T15:35:40+00:00",
+   "type": "daily_report",
+   "to": [],
+   "result": {
+    "sent": false,
+    "error": "notifications off or no recipients"
+   }
   }
  ],
  "regime": {
@@ -2014,7 +2028,7 @@
   "finished_at_utc": "2026-12-02T17:00:22+00:00",
   "proposal_symbols": []
  },
- "last_monitor": "2026-12-02T16:59:50+00:00",
+ "last_monitor": "2026-12-03T15:35:40+00:00",
  "reports": {
   "daily": [
    {
@@ -2036,6 +2050,33 @@
      "max_drawdown_pct": 0.0,
      "heat_pct": 0.0,
      "period_start": "2026-11-27"
+    },
+    "trades": 0,
+    "decisions": 0,
+    "delivery": {
+     "sent": false,
+     "error": "notifications off or no recipients"
+    }
+   },
+   {
+    "kind": "daily",
+    "generated_at_utc": "2026-12-03T15:35:40+00:00",
+    "period_start": "2026-12-03",
+    "performance": {
+     "equity": 10000.0,
+     "cash": 10000.0,
+     "market_value": 0,
+     "period_pnl": 0.0,
+     "period_pnl_pct": 0.0,
+     "total_pnl": 0.0,
+     "total_return_pct": 0.0,
+     "period_trades": 0,
+     "total_trades": 0,
+     "win_rate": 0.0,
+     "avg_r": null,
+     "max_drawdown_pct": 0.0,
+     "heat_pct": 0.0,
+     "period_start": "2026-12-03"
     },
     "trades": 0,
     "decisions": 0,
