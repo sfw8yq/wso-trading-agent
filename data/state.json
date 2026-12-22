@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "created_at": "2026-10-29T07:33:18+00:00",
- "updated_at": "2026-12-18T17:59:07+00:00",
+ "updated_at": "2026-12-22T19:48:51+00:00",
  "settings": {
   "trading_capital": 10000.0,
   "paper_mode": true,
@@ -97,6 +97,11 @@
    },
    {
     "date": "2026-12-18",
+    "equity": 10000.0,
+    "cash": 10000.0
+   },
+   {
+    "date": "2026-12-22",
     "equity": 10000.0,
     "cash": 10000.0
    }
@@ -2036,6 +2041,22 @@
    "decision": "HOLD",
    "reason": "no candidate cleared score \u2265 75 and R:R \u2265 2.0 \u2014 no new orders",
    "rule": "Default under uncertainty = WATCHLIST"
+  },
+  {
+   "id": "1b7be6fb",
+   "at": "2026-12-22T19:48:51+00:00",
+   "symbol": null,
+   "decision": "INFO",
+   "reason": "regime risk_off (score 30.1); leaders Communication, Semiconductors, Technology, Industrials; laggards Financials, Health Care, Consumer Staples, Semiconductors",
+   "rule": "Gate 2 market regime"
+  },
+  {
+   "id": "fe6ceb99",
+   "at": "2026-12-22T19:48:51+00:00",
+   "symbol": null,
+   "decision": "HOLD",
+   "reason": "risk_off regime: no new positions permitted",
+   "rule": "Position sizing: risk_off = 0%"
   }
  ],
  "alerts": [
@@ -2108,109 +2129,111 @@
   }
  ],
  "regime": {
-  "regime": "defensive",
-  "score": 40.7,
-  "computed_at_utc": "2026-12-18T17:58:56+00:00",
-  "as_of_close": "2026-12-18",
+  "regime": "risk_off",
+  "score": 30.1,
+  "computed_at_utc": "2026-12-22T19:48:51+00:00",
+  "as_of_close": "2026-12-22",
   "facts": {
    "SPY": {
-    "close": 725.76,
-    "ema21": 720.09,
-    "ema48": 733.84,
-    "ema200": 732.77,
+    "close": 727.47,
+    "ema21": 720.07,
+    "ema48": 731.44,
+    "ema200": 731.23,
     "above21": true,
     "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -7.15,
-    "ret_1m_pct": -0.61,
-    "as_of": "2026-12-18"
+    "pct_from_52w_high": -6.62,
+    "ret_1m_pct": 5.8,
+    "as_of": "2026-12-22"
    },
    "QQQ": {
-    "close": 674.36,
-    "ema21": 654.34,
-    "ema48": 670.85,
-    "ema200": 679.5,
+    "close": 667.72,
+    "ema21": 656.83,
+    "ema48": 670.06,
+    "ema200": 679.11,
     "above21": true,
-    "above48": true,
+    "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -11.6,
-    "ret_1m_pct": 2.25,
-    "as_of": "2026-12-18"
+    "pct_from_52w_high": -12.32,
+    "ret_1m_pct": 9.93,
+    "as_of": "2026-12-22"
    },
    "IWM": {
-    "close": 266.85,
-    "ema21": 267.16,
-    "ema48": 271.66,
-    "ema200": 274.84,
+    "close": 265.54,
+    "ema21": 267.04,
+    "ema48": 271.25,
+    "ema200": 275.06,
     "above21": false,
     "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -11.98,
-    "ret_1m_pct": -0.81,
-    "as_of": "2026-12-18"
+    "pct_from_52w_high": -12.41,
+    "ret_1m_pct": 3.9,
+    "as_of": "2026-12-22"
    },
    "SOXX": {
-    "close": 147.45,
-    "ema21": 138.96,
-    "ema48": 147.35,
-    "ema200": 153.97,
+    "close": 140.43,
+    "ema21": 139.9,
+    "ema48": 147.12,
+    "ema200": 154.1,
     "above21": true,
-    "above48": true,
+    "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -32.42,
-    "ret_1m_pct": 4.11,
-    "as_of": "2026-12-18"
+    "pct_from_52w_high": -35.64,
+    "ret_1m_pct": 13.97,
+    "as_of": "2026-12-22"
    },
    "DIA": {
-    "close": 495.78,
-    "ema21": 498.12,
-    "ema48": 505.86,
-    "ema200": 506.1,
+    "close": 496.42,
+    "ema21": 497.01,
+    "ema48": 504.09,
+    "ema200": 505.09,
     "above21": false,
     "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -8.92,
-    "ret_1m_pct": -1.08,
-    "as_of": "2026-12-18"
+    "pct_from_52w_high": -8.59,
+    "ret_1m_pct": 3.43,
+    "as_of": "2026-12-22"
    },
-   "VIX": 18.28,
-   "breadth_pct_above_48ema": 50.6
+   "VIX": 17.46,
+   "breadth_pct_above_48ema": 48.5
   },
   "sector_1m_returns": {
-   "Communication": 7.68,
-   "Semiconductors": 4.11,
-   "Real Estate": 2.2,
-   "Technology": 1.98,
-   "Industrials": 0.96,
-   "Consumer Discretionary": -1.13,
-   "Utilities": -1.24,
-   "Health Care": -1.61,
-   "Consumer Staples": -2.05,
-   "Energy": -2.23,
-   "Financials": -2.44,
-   "Materials": -2.7
+   "Communication": 16.37,
+   "Semiconductors": 13.97,
+   "Technology": 10.5,
+   "Industrials": 6.6,
+   "Consumer Discretionary": 5.05,
+   "Real Estate": 4.94,
+   "Energy": 2.3,
+   "Materials": 1.96,
+   "Utilities": 1.45,
+   "Financials": 1.33,
+   "Health Care": 1.11,
+   "Consumer Staples": -2.0
   },
   "leaders": [
    "Communication",
    "Semiconductors",
-   "Real Estate",
-   "Technology"
+   "Technology",
+   "Industrials"
   ],
   "laggards": [
-   "Energy",
    "Financials",
-   "Materials"
+   "Health Care",
+   "Consumer Staples",
+   "Semiconductors"
   ],
   "notes": [
    "SPY below 48 EMA: intermediate trend broken",
-   "IWM below 48 EMA: small caps lagging"
+   "IWM below 48 EMA: small caps lagging",
+   "SOXX below 48 EMA: semis/AI-infra penalized"
   ],
-  "new_positions_allowed": true,
+  "new_positions_allowed": false,
   "label": "fact: computed from daily closes; regime label is a rule-based inference"
  },
  "last_cycle": {
@@ -2533,7 +2556,7 @@
   "finished_at_utc": "2026-12-18T17:59:07+00:00",
   "proposal_symbols": []
  },
- "last_monitor": "2026-12-18T17:58:47+00:00",
+ "last_monitor": "2026-12-22T19:48:44+00:00",
  "reports": {
   "daily": [
    {
