@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "created_at": "2026-10-29T07:33:18+00:00",
- "updated_at": "2026-12-25T19:11:32+00:00",
+ "updated_at": "2026-12-29T20:37:48+00:00",
  "settings": {
   "trading_capital": 10000.0,
   "paper_mode": true,
@@ -119,6 +119,11 @@
     "date": "2026-12-25",
     "equity": 10000.0,
     "cash": 10000.0
+   },
+   {
+    "date": "2026-12-29",
+    "equity": 10000.0,
+    "cash": 10000.0
    }
   ],
   "realized_pnl": 0.0
@@ -129,250 +134,250 @@
  "pending_proposals": [],
  "watchlist": [
   {
-   "symbol": "CME",
-   "setup": "pullback_to_21ema",
-   "price": 321.96,
-   "score": 75.6,
-   "reasons": [
-    "reward:risk 0.74 < 2.0"
-   ],
-   "stop": 303.11,
-   "t1": 331.25,
-   "t2": 340.54,
-   "expected_rr": 0.74,
-   "added_at_utc": "2026-12-25T19:11:32+00:00",
-   "trigger": "re-test of 21 EMA 314.4 with rising volume"
-  },
-  {
-   "symbol": "CTAS",
-   "setup": "pullback_to_21ema",
-   "price": 228.32,
-   "score": 74.5,
-   "reasons": [
-    "reward:risk 0.70 < 2.0",
-    "score 74.5 in watchlist band"
-   ],
-   "stop": 212.73,
-   "t1": 237.42,
-   "t2": 241.0,
-   "expected_rr": 0.7,
-   "added_at_utc": "2026-12-25T19:11:29+00:00",
-   "trigger": "re-test of 21 EMA 223.02 with rising volume"
-  },
-  {
-   "symbol": "EXPD",
-   "setup": "pullback_to_21ema",
-   "price": 202.91,
-   "score": 74.1,
-   "reasons": [
-    "reward:risk 0.62 < 2.0",
-    "score 74.1 in watchlist band"
-   ],
-   "stop": 192.08,
-   "t1": 209.38,
-   "t2": 210.0,
-   "expected_rr": 0.62,
-   "added_at_utc": "2026-12-25T19:11:29+00:00",
-   "trigger": "re-test of 21 EMA 199.91 with rising volume"
-  },
-  {
    "symbol": "REGN",
    "setup": "breakout_watch",
-   "price": 1049.51,
-   "score": 73.9,
+   "price": 1052.42,
+   "score": 75.1,
    "reasons": [
-    "reward:risk 1.21 < 2.0",
-    "score 73.9 in watchlist band"
+    "reward:risk 1.07 < 2.0"
    ],
-   "stop": 991.63,
-   "t1": 1096.23,
-   "t2": 1142.96,
-   "expected_rr": 1.21,
-   "added_at_utc": "2026-12-25T19:11:30+00:00",
-   "trigger": "close above 1068.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 1013.83 that holds"
+   "stop": 992.07,
+   "t1": 1095.59,
+   "t2": 1138.76,
+   "expected_rr": 1.07,
+   "added_at_utc": "2026-12-29T20:37:47+00:00",
+   "trigger": "close above 1068.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 1019.5 that holds"
   },
   {
-   "symbol": "EMR",
+   "symbol": "SPOT",
    "setup": "pullback_to_21ema",
-   "price": 164.39,
-   "score": 72.9,
+   "price": 625.37,
+   "score": 74.4,
    "reasons": [
-    "reward:risk 1.10 < 2.0",
-    "score 72.9 in watchlist band"
+    "reward:risk 0.99 < 2.0",
+    "score 74.4 in watchlist band"
    ],
-   "stop": 149.12,
-   "t1": 172.29,
-   "t2": 190.0,
-   "expected_rr": 1.1,
-   "added_at_utc": "2026-12-25T19:11:30+00:00",
-   "trigger": "re-test of 21 EMA 160.97 with rising volume"
+   "stop": 573.69,
+   "t1": 657.49,
+   "t2": 694.93,
+   "expected_rr": 0.99,
+   "added_at_utc": "2026-12-29T20:37:44+00:00",
+   "trigger": "re-test of 21 EMA 615.89 with rising volume"
+  },
+  {
+   "symbol": "LNG",
+   "setup": "pullback_to_21ema",
+   "price": 317.78,
+   "score": 74.2,
+   "reasons": [
+    "reward:risk 1.04 < 2.0",
+    "score 74.2 in watchlist band"
+   ],
+   "stop": 297.46,
+   "t1": 329.99,
+   "t2": 348.0,
+   "expected_rr": 1.04,
+   "added_at_utc": "2026-12-29T20:37:45+00:00",
+   "trigger": "re-test of 21 EMA 311.46 with rising volume"
+  },
+  {
+   "symbol": "AAPL",
+   "setup": "pullback_to_21ema",
+   "price": 343.29,
+   "score": 73.7,
+   "reasons": [
+    "reward:risk 0.97 < 2.0",
+    "score 73.7 in watchlist band"
+   ],
+   "stop": 321.67,
+   "t1": 360.83,
+   "t2": 367.75,
+   "expected_rr": 0.97,
+   "added_at_utc": "2026-12-29T20:37:46+00:00",
+   "trigger": "re-test of 21 EMA 342.41 with rising volume"
   },
   {
    "symbol": "PLTR",
    "setup": "extended",
-   "price": 208.16,
-   "score": 72.6,
+   "price": 207.89,
+   "score": 72.7,
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.43 < 2.0",
-    "score 72.6 in watchlist band"
+    "reward:risk 0.47 < 2.0",
+    "score 72.7 in watchlist band"
    ],
-   "stop": 171.16,
+   "stop": 173.7,
    "t1": 212.94,
    "t2": 235.0,
-   "expected_rr": 0.43,
-   "added_at_utc": "2026-12-25T19:11:28+00:00",
-   "trigger": "pullback toward 21 EMA 189.09 (currently 10.1% above)"
-  },
-  {
-   "symbol": "V",
-   "setup": "breakout_watch",
-   "price": 447.41,
-   "score": 72.4,
-   "reasons": [
-    "reward:risk 0.44 < 2.0",
-    "score 72.4 in watchlist band"
-   ],
-   "stop": 410.72,
-   "t1": 462.11,
-   "t2": 465.0,
-   "expected_rr": 0.44,
-   "added_at_utc": "2026-12-25T19:11:31+00:00",
-   "trigger": "close above 447.54 on \u22651.2\u00d7 volume, or pullback to 21 EMA 429.77 that holds"
+   "expected_rr": 0.47,
+   "added_at_utc": "2026-12-29T20:37:43+00:00",
+   "trigger": "pullback toward 21 EMA 192.26 (currently 8.1% above)"
   },
   {
    "symbol": "DIS",
    "setup": "breakout_watch",
-   "price": 136.27,
-   "score": 71.8,
+   "price": 135.63,
+   "score": 72.0,
    "reasons": [
     "reward:risk 0.58 < 2.0",
-    "score 71.8 in watchlist band"
+    "score 72.0 in watchlist band"
    ],
-   "stop": 122.94,
-   "t1": 141.48,
-   "t2": 146.69,
+   "stop": 122.97,
+   "t1": 140.56,
+   "t2": 145.48,
    "expected_rr": 0.58,
-   "added_at_utc": "2026-12-25T19:11:27+00:00",
-   "trigger": "close above 136.64 on \u22651.2\u00d7 volume, or pullback to 21 EMA 128.93 that holds"
+   "added_at_utc": "2026-12-29T20:37:41+00:00",
+   "trigger": "close above 136.64 on \u22651.2\u00d7 volume, or pullback to 21 EMA 130.07 that holds"
+  },
+  {
+   "symbol": "TRGP",
+   "setup": "breakout_watch",
+   "price": 319.32,
+   "score": 71.5,
+   "reasons": [
+    "reward:risk 0.50 < 2.0",
+    "score 71.5 in watchlist band"
+   ],
+   "stop": 286.23,
+   "t1": 334.28,
+   "t2": 337.5,
+   "expected_rr": 0.5,
+   "added_at_utc": "2026-12-29T20:37:43+00:00",
+   "trigger": "close above 320.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 304.88 that holds"
   },
   {
    "symbol": "ANET",
    "setup": "extended",
-   "price": 234.54,
+   "price": 234.02,
    "score": 71.1,
    "reasons": [
     "no actionable setup (extended)",
     "reward:risk 0.57 < 2.0",
     "score 71.1 in watchlist band"
    ],
-   "stop": 182.07,
-   "t1": 254.73,
-   "t2": 274.93,
+   "stop": 185.2,
+   "t1": 252.78,
+   "t2": 271.53,
    "expected_rr": 0.57,
-   "added_at_utc": "2026-12-25T19:11:26+00:00",
-   "trigger": "pullback toward 21 EMA 206.9 (currently 13.4% above)"
+   "added_at_utc": "2026-12-29T20:37:39+00:00",
+   "trigger": "pullback toward 21 EMA 211.66 (currently 10.6% above)"
+  },
+  {
+   "symbol": "KMI",
+   "setup": "breakout_watch",
+   "price": 34.08,
+   "score": 70.4,
+   "reasons": [
+    "reward:risk 0.74 < 2.0",
+    "score 70.4 in watchlist band"
+   ],
+   "stop": 30.48,
+   "t1": 35.47,
+   "t2": 38.0,
+   "expected_rr": 0.74,
+   "added_at_utc": "2026-12-29T20:37:45+00:00",
+   "trigger": "close above 34.44 on \u22651.2\u00d7 volume, or pullback to 21 EMA 32.7 that holds"
   },
   {
    "symbol": "FTNT",
    "setup": "extended",
-   "price": 202.14,
-   "score": 70.5,
+   "price": 207.48,
+   "score": 70.2,
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.75 < 2.0",
-    "score 70.5 in watchlist band"
+    "reward:risk 0.56 < 2.0",
+    "score 70.2 in watchlist band"
    ],
-   "stop": 163.06,
-   "t1": 221.69,
-   "t2": 241.23,
-   "expected_rr": 0.75,
-   "added_at_utc": "2026-12-25T19:11:25+00:00",
-   "trigger": "pullback toward 21 EMA 175.1 (currently 15.4% above)"
-  },
-  {
-   "symbol": "META",
-   "setup": "extended",
-   "price": 736.89,
-   "score": 69.9,
-   "reasons": [
-    "no actionable setup (extended)",
-    "reward:risk 0.91 < 2.0",
-    "score 69.9 in watchlist band"
-   ],
-   "stop": 651.17,
-   "t1": 779.22,
-   "t2": 850.0,
-   "expected_rr": 0.91,
-   "added_at_utc": "2026-12-25T19:11:29+00:00",
-   "trigger": "pullback toward 21 EMA 680.17 (currently 8.3% above)"
+   "stop": 163.45,
+   "t1": 223.88,
+   "t2": 240.29,
+   "expected_rr": 0.56,
+   "added_at_utc": "2026-12-29T20:37:39+00:00",
+   "trigger": "pullback toward 21 EMA 180.33 (currently 15.1% above)"
   },
   {
    "symbol": "CSCO",
    "setup": "extended",
-   "price": 133.23,
-   "score": 69.6,
+   "price": 135.21,
+   "score": 69.4,
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.76 < 2.0",
-    "score 69.6 in watchlist band"
+    "reward:risk 0.65 < 2.0",
+    "score 69.4 in watchlist band"
    ],
-   "stop": 113.4,
-   "t1": 143.27,
-   "t2": 153.32,
-   "expected_rr": 0.76,
-   "added_at_utc": "2026-12-25T19:11:25+00:00",
-   "trigger": "pullback toward 21 EMA 118.94 (currently 12.0% above)"
-  },
-  {
-   "symbol": "AMT",
-   "setup": "new_52w_high",
-   "price": 204.29,
-   "score": 66.7,
-   "reasons": [
-    "reward:risk 0.62 < 2.0",
-    "score 66.7 in watchlist band"
-   ],
-   "stop": 186.23,
-   "t1": 211.46,
-   "t2": 219.5,
-   "expected_rr": 0.62,
-   "added_at_utc": "2026-12-25T19:11:31+00:00",
-   "trigger": "close above 204.29 on \u22651.2\u00d7 volume, or pullback to 21 EMA 193.22 that holds"
-  },
-  {
-   "symbol": "PANW",
-   "setup": "extended",
-   "price": 500.95,
-   "score": 65.8,
-   "reasons": [
-    "no actionable setup (extended)",
-    "reward:risk 0.77 < 2.0",
-    "score 65.8 in watchlist band"
-   ],
-   "stop": 414.96,
-   "t1": 545.18,
-   "t2": 589.42,
-   "expected_rr": 0.77,
-   "added_at_utc": "2026-12-25T19:11:25+00:00",
-   "trigger": "pullback toward 21 EMA 448.39 (currently 11.7% above)"
+   "stop": 114.89,
+   "t1": 143.96,
+   "t2": 152.7,
+   "expected_rr": 0.65,
+   "added_at_utc": "2026-12-29T20:37:38+00:00",
+   "trigger": "pullback toward 21 EMA 121.52 (currently 11.3% above)"
   },
   {
    "symbol": "SHOP",
    "setup": "extended",
-   "price": 179.99,
-   "score": 65.7,
+   "price": 176.42,
+   "score": 68.6,
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.57 < 2.0",
-    "score 65.7 in watchlist band"
+    "reward:risk 0.94 < 2.0",
+    "score 68.6 in watchlist band"
    ],
-   "stop": 144.27,
+   "stop": 153.74,
    "t1": 184.5,
-   "t2": 216.42,
-   "expected_rr": 0.57,
-   "added_at_utc": "2026-12-25T19:11:26+00:00",
-   "trigger": "pullback toward 21 EMA 161.4 (currently 11.5% above)"
+   "t2": 210.69,
+   "expected_rr": 0.94,
+   "added_at_utc": "2026-12-29T20:37:41+00:00",
+   "trigger": "pullback toward 21 EMA 163.9 (currently 7.6% above)"
+  },
+  {
+   "symbol": "OKTA",
+   "setup": "extended",
+   "price": 242.79,
+   "score": 67.5,
+   "reasons": [
+    "no actionable setup (extended)",
+    "reward:risk 0.64 < 2.0",
+    "score 67.5 in watchlist band"
+   ],
+   "stop": 191.27,
+   "t1": 264.77,
+   "t2": 286.74,
+   "expected_rr": 0.64,
+   "added_at_utc": "2026-12-29T20:37:42+00:00",
+   "trigger": "pullback toward 21 EMA 217.89 (currently 11.4% above)"
+  },
+  {
+   "symbol": "AMT",
+   "setup": "breakout_watch",
+   "price": 201.45,
+   "score": 67.4,
+   "reasons": [
+    "reward:risk 1.00 < 2.0",
+    "score 67.4 in watchlist band"
+   ],
+   "stop": 189.1,
+   "t1": 208.12,
+   "t2": 219.5,
+   "expected_rr": 1.0,
+   "added_at_utc": "2026-12-29T20:37:48+00:00",
+   "trigger": "close above 205.38 on \u22651.2\u00d7 volume, or pullback to 21 EMA 194.88 that holds"
+  },
+  {
+   "symbol": "PANW",
+   "setup": "extended",
+   "price": 508.29,
+   "score": 65.6,
+   "reasons": [
+    "no actionable setup (extended)",
+    "reward:risk 0.65 < 2.0",
+    "score 65.6 in watchlist band"
+   ],
+   "stop": 415.52,
+   "t1": 548.07,
+   "t2": 587.85,
+   "expected_rr": 0.65,
+   "added_at_utc": "2026-12-29T20:37:37+00:00",
+   "trigger": "pullback toward 21 EMA 458.11 (currently 10.9% above)"
   }
  ],
  "decision_log": [
@@ -3241,6 +3246,380 @@
    "decision": "HOLD",
    "reason": "no candidate cleared score \u2265 75 and R:R \u2265 2.0 \u2014 no new orders",
    "rule": "Default under uncertainty = WATCHLIST"
+  },
+  {
+   "id": "aed263fa",
+   "at": "2026-12-29T20:37:36+00:00",
+   "symbol": null,
+   "decision": "INFO",
+   "reason": "regime balanced (score 53.5); leaders Communication, Semiconductors, Technology, Energy; laggards Financials, Consumer Staples, Materials, Semiconductors",
+   "rule": "Gate 2 market regime"
+  },
+  {
+   "id": "8d9230ad",
+   "at": "2026-12-29T20:37:36+00:00",
+   "symbol": null,
+   "decision": "INFO",
+   "reason": "52 names passed the structural screen; 18 shortlisted for specialist review",
+   "rule": "Gate 3 universe screen"
+  },
+  {
+   "id": "c6780c00",
+   "at": "2026-12-29T20:37:37+00:00",
+   "symbol": "ZS",
+   "decision": "REJECT",
+   "reason": "no actionable setup (extended); reward:risk 0.67 < 2.0; score 59.2 below 65",
+   "rule": "WSO score + CIO decision rules",
+   "score": 59.2,
+   "setup": "extended",
+   "expected_rr": 0.67,
+   "stop": 244.69,
+   "t1": 309.58,
+   "t2": 341.39,
+   "earnings_next": "2027-02-25",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 16.5% stop",
+    "Valuation offers little cushion if growth disappoints"
+   ]
+  },
+  {
+   "id": "4b69abc9",
+   "at": "2026-12-29T20:37:37+00:00",
+   "symbol": "PANW",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.65 < 2.0; score 65.6 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 65.6,
+   "setup": "extended",
+   "expected_rr": 0.65,
+   "stop": 415.52,
+   "t1": 548.07,
+   "t2": 587.85,
+   "earnings_next": "2027-02-16",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 18.2% stop",
+    "Valuation offers little cushion if growth disappoints"
+   ]
+  },
+  {
+   "id": "5981574f",
+   "at": "2026-12-29T20:37:38+00:00",
+   "symbol": "CSCO",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.65 < 2.0; score 69.4 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 69.4,
+   "setup": "extended",
+   "expected_rr": 0.65,
+   "stop": 114.89,
+   "t1": 143.96,
+   "t2": 152.7,
+   "earnings_next": "2027-02-10",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 15.0% stop",
+    "Valuation offers little cushion if growth disappoints"
+   ]
+  },
+  {
+   "id": "e0cd8b78",
+   "at": "2026-12-29T20:37:39+00:00",
+   "symbol": "FTNT",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.56 < 2.0; score 70.2 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 70.2,
+   "setup": "extended",
+   "expected_rr": 0.56,
+   "stop": 163.45,
+   "t1": 223.88,
+   "t2": 240.29,
+   "earnings_next": "2027-02-04",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 21.2% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ]
+  },
+  {
+   "id": "f916fdf2",
+   "at": "2026-12-29T20:37:39+00:00",
+   "symbol": "ANET",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.57 < 2.0; score 71.1 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 71.1,
+   "setup": "extended",
+   "expected_rr": 0.57,
+   "stop": 185.2,
+   "t1": 252.78,
+   "t2": 271.53,
+   "earnings_next": "2027-02-09",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 20.9% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ]
+  },
+  {
+   "id": "32eea141",
+   "at": "2026-12-29T20:37:40+00:00",
+   "symbol": "NET",
+   "decision": "REJECT",
+   "reason": "no actionable setup (extended); reward:risk 0.72 < 2.0; score 57.3 below 65",
+   "rule": "WSO score + CIO decision rules",
+   "score": 57.3,
+   "setup": "extended",
+   "expected_rr": 0.72,
+   "stop": 307.94,
+   "t1": 441.01,
+   "t2": 484.42,
+   "earnings_next": "2027-02-09",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Penalty: high volatility (ATR > 5% of price)",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 22.6% stop"
+   ]
+  },
+  {
+   "id": "a13f4e5e",
+   "at": "2026-12-29T20:37:41+00:00",
+   "symbol": "SHOP",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.94 < 2.0; score 68.6 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 68.6,
+   "setup": "extended",
+   "expected_rr": 0.94,
+   "stop": 153.74,
+   "t1": 184.5,
+   "t2": 210.69,
+   "earnings_next": "2027-02-10",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.9 is below the 2.0 minimum at a 12.9% stop",
+    "Valuation offers little cushion if growth disappoints"
+   ]
+  },
+  {
+   "id": "1e22768c",
+   "at": "2026-12-29T20:37:41+00:00",
+   "symbol": "DIS",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 0.58 < 2.0; score 72.0 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 72.0,
+   "setup": "breakout_watch",
+   "expected_rr": 0.58,
+   "stop": 122.97,
+   "t1": 140.56,
+   "t2": 145.48,
+   "earnings_next": "2027-02-01",
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 9.3% stop"
+   ]
+  },
+  {
+   "id": "eee0723b",
+   "at": "2026-12-29T20:37:42+00:00",
+   "symbol": "OKTA",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.64 < 2.0; score 67.5 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 67.5,
+   "setup": "extended",
+   "expected_rr": 0.64,
+   "stop": 191.27,
+   "t1": 264.77,
+   "t2": 286.74,
+   "earnings_next": "2027-03-03",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 21.2% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ]
+  },
+  {
+   "id": "e5c81993",
+   "at": "2026-12-29T20:37:43+00:00",
+   "symbol": "PLTR",
+   "decision": "WATCHLIST",
+   "reason": "no actionable setup (extended); reward:risk 0.47 < 2.0; score 72.7 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 72.7,
+   "setup": "extended",
+   "expected_rr": 0.47,
+   "stop": 173.7,
+   "t1": 212.94,
+   "t2": 235.0,
+   "earnings_next": "2027-02-01",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.5 is below the 2.0 minimum at a 16.4% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ]
+  },
+  {
+   "id": "18eb91db",
+   "at": "2026-12-29T20:37:43+00:00",
+   "symbol": "TRGP",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 0.50 < 2.0; score 71.5 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 71.5,
+   "setup": "breakout_watch",
+   "expected_rr": 0.5,
+   "stop": 286.23,
+   "t1": 334.28,
+   "t2": 337.5,
+   "earnings_next": "2027-02-18",
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 0.5 is below the 2.0 minimum at a 10.4% stop"
+   ]
+  },
+  {
+   "id": "9e59cda7",
+   "at": "2026-12-29T20:37:44+00:00",
+   "symbol": "SPOT",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 0.99 < 2.0; score 74.4 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 74.4,
+   "setup": "pullback_to_21ema",
+   "expected_rr": 0.99,
+   "stop": 573.69,
+   "t1": 657.49,
+   "t2": 694.93,
+   "earnings_next": "2027-02-09",
+   "bear_case": [
+    "Reward:risk 1.0 is below the 2.0 minimum at a 8.3% stop"
+   ]
+  },
+  {
+   "id": "cfb1d5cd",
+   "at": "2026-12-29T20:37:45+00:00",
+   "symbol": "LNG",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 1.04 < 2.0; score 74.2 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 74.2,
+   "setup": "pullback_to_21ema",
+   "expected_rr": 1.04,
+   "stop": 297.46,
+   "t1": 329.99,
+   "t2": 348.0,
+   "earnings_next": "2027-02-25",
+   "bear_case": [
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.4% stop"
+   ]
+  },
+  {
+   "id": "12813ff0",
+   "at": "2026-12-29T20:37:45+00:00",
+   "symbol": "KMI",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 0.74 < 2.0; score 70.4 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 70.4,
+   "setup": "breakout_watch",
+   "expected_rr": 0.74,
+   "stop": 30.48,
+   "t1": 35.47,
+   "t2": 38.0,
+   "earnings_next": "2027-01-27",
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 10.6% stop"
+   ]
+  },
+  {
+   "id": "c5306c37",
+   "at": "2026-12-29T20:37:46+00:00",
+   "symbol": "AAPL",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 0.97 < 2.0; score 73.7 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 73.7,
+   "setup": "pullback_to_21ema",
+   "expected_rr": 0.97,
+   "stop": 321.67,
+   "t1": 360.83,
+   "t2": 367.75,
+   "earnings_next": "2027-01-28",
+   "bear_case": [
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.3% stop"
+   ]
+  },
+  {
+   "id": "6727b98d",
+   "at": "2026-12-29T20:37:47+00:00",
+   "symbol": "REGN",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 1.07 < 2.0",
+   "rule": "WSO score + CIO decision rules",
+   "score": 75.1,
+   "setup": "breakout_watch",
+   "expected_rr": 1.07,
+   "stop": 992.07,
+   "t1": 1095.59,
+   "t2": 1138.76,
+   "earnings_next": "2027-01-29",
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 1.1 is below the 2.0 minimum at a 5.7% stop",
+    "Valuation offers little cushion if growth disappoints"
+   ]
+  },
+  {
+   "id": "e4581067",
+   "at": "2026-12-29T20:37:47+00:00",
+   "symbol": "NUE",
+   "decision": "REJECT",
+   "reason": "no actionable setup (extended); reward:risk 0.44 < 2.0; score 63.0 below 65",
+   "rule": "WSO score + CIO decision rules",
+   "score": 63.0,
+   "setup": "extended",
+   "expected_rr": 0.44,
+   "stop": 236.57,
+   "t1": 299.08,
+   "t2": 309.5,
+   "earnings_next": "2027-01-27",
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.4 is below the 2.0 minimum at a 16.6% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ]
+  },
+  {
+   "id": "482082c8",
+   "at": "2026-12-29T20:37:48+00:00",
+   "symbol": "AMT",
+   "decision": "WATCHLIST",
+   "reason": "reward:risk 1.00 < 2.0; score 67.4 in watchlist band",
+   "rule": "WSO score + CIO decision rules",
+   "score": 67.4,
+   "setup": "breakout_watch",
+   "expected_rr": 1.0,
+   "stop": 189.1,
+   "t1": 208.12,
+   "t2": 219.5,
+   "earnings_next": "2027-02-23",
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.1% stop"
+   ]
+  },
+  {
+   "id": "b1c80b2e",
+   "at": "2026-12-29T20:37:48+00:00",
+   "symbol": null,
+   "decision": "HOLD",
+   "reason": "no candidate cleared score \u2265 75 and R:R \u2265 2.0 \u2014 no new orders",
+   "rule": "Default under uncertainty = WATCHLIST"
   }
  ],
  "alerts": [
@@ -3330,106 +3709,116 @@
     "sent": false,
     "error": "notifications off or no recipients"
    }
+  },
+  {
+   "at": "2026-12-29T20:37:48+00:00",
+   "type": "setup_alert",
+   "subject": "[WSO] Setup alert: 0 possible entries, 15 on watchlist",
+   "to": [],
+   "result": {
+    "sent": false,
+    "error": "notifications off or no recipients"
+   }
   }
  ],
  "regime": {
   "regime": "balanced",
-  "score": 56.9,
-  "computed_at_utc": "2026-12-25T19:11:23+00:00",
-  "as_of_close": "2026-12-24",
+  "score": 53.5,
+  "computed_at_utc": "2026-12-29T20:37:36+00:00",
+  "as_of_close": "2026-12-29",
   "facts": {
    "SPY": {
-    "close": 740.23,
-    "ema21": 723.18,
-    "ema48": 731.97,
-    "ema200": 731.79,
+    "close": 736.47,
+    "ema21": 725.66,
+    "ema48": 732.41,
+    "ema200": 731.71,
     "above21": true,
     "above48": true,
     "above200": true,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -4.99,
-    "ret_1m_pct": 3.32,
-    "as_of": "2026-12-24"
+    "pct_from_52w_high": -5.47,
+    "ret_1m_pct": 1.45,
+    "as_of": "2026-12-29"
    },
    "QQQ": {
-    "close": 680.84,
-    "ema21": 660.81,
-    "ema48": 670.84,
-    "ema200": 679.49,
+    "close": 674.85,
+    "ema21": 663.57,
+    "ema48": 671.31,
+    "ema200": 679.2,
     "above21": true,
     "above48": true,
-    "above200": true,
+    "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -10.6,
-    "ret_1m_pct": 6.88,
-    "as_of": "2026-12-24"
+    "pct_from_52w_high": -11.38,
+    "ret_1m_pct": 3.85,
+    "as_of": "2026-12-29"
    },
    "IWM": {
-    "close": 268.07,
-    "ema21": 267.12,
-    "ema48": 270.94,
-    "ema200": 274.74,
-    "above21": true,
+    "close": 266.59,
+    "ema21": 267.08,
+    "ema48": 270.62,
+    "ema200": 274.46,
+    "above21": false,
     "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -11.57,
-    "ret_1m_pct": 0.76,
-    "as_of": "2026-12-24"
+    "pct_from_52w_high": -12.06,
+    "ret_1m_pct": -2.23,
+    "as_of": "2026-12-29"
    },
    "SOXX": {
-    "close": 141.76,
-    "ema21": 140.35,
-    "ema48": 146.75,
-    "ema200": 153.93,
-    "above21": true,
+    "close": 139.98,
+    "ema21": 140.5,
+    "ema48": 146.31,
+    "ema200": 153.66,
+    "above21": false,
     "above48": false,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -35.02,
-    "ret_1m_pct": 10.39,
-    "as_of": "2026-12-24"
+    "pct_from_52w_high": -35.84,
+    "ret_1m_pct": 4.57,
+    "as_of": "2026-12-29"
    },
    "DIA": {
-    "close": 504.53,
-    "ema21": 498.0,
-    "ema48": 503.98,
-    "ema200": 505.33,
+    "close": 504.21,
+    "ema21": 499.07,
+    "ema48": 503.99,
+    "ema200": 505.11,
     "above21": true,
     "above48": true,
     "above200": false,
     "ema21_gt_48": false,
-    "pct_from_52w_high": -7.09,
-    "ret_1m_pct": 1.19,
-    "as_of": "2026-12-24"
+    "pct_from_52w_high": -7.15,
+    "ret_1m_pct": -0.44,
+    "as_of": "2026-12-29"
    },
-   "VIX": 14.82,
-   "breadth_pct_above_48ema": 59.5
+   "VIX": 15.52,
+   "breadth_pct_above_48ema": 62.0
   },
   "sector_1m_returns": {
-   "Communication": 13.37,
-   "Semiconductors": 10.39,
-   "Technology": 6.83,
-   "Industrials": 5.33,
-   "Real Estate": 4.95,
-   "Energy": 3.38,
-   "Utilities": 1.49,
-   "Consumer Discretionary": 1.33,
-   "Financials": 0.37,
-   "Materials": -0.06,
-   "Health Care": -1.36,
-   "Consumer Staples": -2.15
+   "Communication": 8.3,
+   "Semiconductors": 4.57,
+   "Technology": 4.02,
+   "Energy": 3.06,
+   "Real Estate": 2.67,
+   "Industrials": 2.58,
+   "Utilities": 0.52,
+   "Health Care": -0.91,
+   "Consumer Discretionary": -1.06,
+   "Financials": -1.64,
+   "Consumer Staples": -2.8,
+   "Materials": -3.38
   },
   "leaders": [
    "Communication",
    "Semiconductors",
    "Technology",
-   "Industrials"
+   "Energy"
   ],
   "laggards": [
-   "Materials",
-   "Health Care",
+   "Financials",
    "Consumer Staples",
+   "Materials",
    "Semiconductors"
   ],
   "notes": [
@@ -3440,359 +3829,359 @@
   "label": "fact: computed from daily closes; regime label is a rule-based inference"
  },
  "last_cycle": {
-  "started_at_utc": "2026-12-25T19:11:15+00:00",
+  "started_at_utc": "2026-12-29T20:37:26+00:00",
   "watchlist": [
-   {
-    "symbol": "CME",
-    "setup": "pullback_to_21ema",
-    "price": 321.96,
-    "score": 75.6,
-    "reasons": [
-     "reward:risk 0.74 < 2.0"
-    ],
-    "stop": 303.11,
-    "t1": 331.25,
-    "t2": 340.54,
-    "expected_rr": 0.74,
-    "added_at_utc": "2026-12-25T19:11:32+00:00",
-    "trigger": "re-test of 21 EMA 314.4 with rising volume"
-   },
-   {
-    "symbol": "CTAS",
-    "setup": "pullback_to_21ema",
-    "price": 228.32,
-    "score": 74.5,
-    "reasons": [
-     "reward:risk 0.70 < 2.0",
-     "score 74.5 in watchlist band"
-    ],
-    "stop": 212.73,
-    "t1": 237.42,
-    "t2": 241.0,
-    "expected_rr": 0.7,
-    "added_at_utc": "2026-12-25T19:11:29+00:00",
-    "trigger": "re-test of 21 EMA 223.02 with rising volume"
-   },
-   {
-    "symbol": "EXPD",
-    "setup": "pullback_to_21ema",
-    "price": 202.91,
-    "score": 74.1,
-    "reasons": [
-     "reward:risk 0.62 < 2.0",
-     "score 74.1 in watchlist band"
-    ],
-    "stop": 192.08,
-    "t1": 209.38,
-    "t2": 210.0,
-    "expected_rr": 0.62,
-    "added_at_utc": "2026-12-25T19:11:29+00:00",
-    "trigger": "re-test of 21 EMA 199.91 with rising volume"
-   },
    {
     "symbol": "REGN",
     "setup": "breakout_watch",
-    "price": 1049.51,
-    "score": 73.9,
+    "price": 1052.42,
+    "score": 75.1,
     "reasons": [
-     "reward:risk 1.21 < 2.0",
-     "score 73.9 in watchlist band"
+     "reward:risk 1.07 < 2.0"
     ],
-    "stop": 991.63,
-    "t1": 1096.23,
-    "t2": 1142.96,
-    "expected_rr": 1.21,
-    "added_at_utc": "2026-12-25T19:11:30+00:00",
-    "trigger": "close above 1068.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 1013.83 that holds"
+    "stop": 992.07,
+    "t1": 1095.59,
+    "t2": 1138.76,
+    "expected_rr": 1.07,
+    "added_at_utc": "2026-12-29T20:37:47+00:00",
+    "trigger": "close above 1068.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 1019.5 that holds"
    },
    {
-    "symbol": "EMR",
+    "symbol": "SPOT",
     "setup": "pullback_to_21ema",
-    "price": 164.39,
-    "score": 72.9,
+    "price": 625.37,
+    "score": 74.4,
     "reasons": [
-     "reward:risk 1.10 < 2.0",
-     "score 72.9 in watchlist band"
+     "reward:risk 0.99 < 2.0",
+     "score 74.4 in watchlist band"
     ],
-    "stop": 149.12,
-    "t1": 172.29,
-    "t2": 190.0,
-    "expected_rr": 1.1,
-    "added_at_utc": "2026-12-25T19:11:30+00:00",
-    "trigger": "re-test of 21 EMA 160.97 with rising volume"
+    "stop": 573.69,
+    "t1": 657.49,
+    "t2": 694.93,
+    "expected_rr": 0.99,
+    "added_at_utc": "2026-12-29T20:37:44+00:00",
+    "trigger": "re-test of 21 EMA 615.89 with rising volume"
+   },
+   {
+    "symbol": "LNG",
+    "setup": "pullback_to_21ema",
+    "price": 317.78,
+    "score": 74.2,
+    "reasons": [
+     "reward:risk 1.04 < 2.0",
+     "score 74.2 in watchlist band"
+    ],
+    "stop": 297.46,
+    "t1": 329.99,
+    "t2": 348.0,
+    "expected_rr": 1.04,
+    "added_at_utc": "2026-12-29T20:37:45+00:00",
+    "trigger": "re-test of 21 EMA 311.46 with rising volume"
+   },
+   {
+    "symbol": "AAPL",
+    "setup": "pullback_to_21ema",
+    "price": 343.29,
+    "score": 73.7,
+    "reasons": [
+     "reward:risk 0.97 < 2.0",
+     "score 73.7 in watchlist band"
+    ],
+    "stop": 321.67,
+    "t1": 360.83,
+    "t2": 367.75,
+    "expected_rr": 0.97,
+    "added_at_utc": "2026-12-29T20:37:46+00:00",
+    "trigger": "re-test of 21 EMA 342.41 with rising volume"
    },
    {
     "symbol": "PLTR",
     "setup": "extended",
-    "price": 208.16,
-    "score": 72.6,
+    "price": 207.89,
+    "score": 72.7,
     "reasons": [
      "no actionable setup (extended)",
-     "reward:risk 0.43 < 2.0",
-     "score 72.6 in watchlist band"
+     "reward:risk 0.47 < 2.0",
+     "score 72.7 in watchlist band"
     ],
-    "stop": 171.16,
+    "stop": 173.7,
     "t1": 212.94,
     "t2": 235.0,
-    "expected_rr": 0.43,
-    "added_at_utc": "2026-12-25T19:11:28+00:00",
-    "trigger": "pullback toward 21 EMA 189.09 (currently 10.1% above)"
-   },
-   {
-    "symbol": "V",
-    "setup": "breakout_watch",
-    "price": 447.41,
-    "score": 72.4,
-    "reasons": [
-     "reward:risk 0.44 < 2.0",
-     "score 72.4 in watchlist band"
-    ],
-    "stop": 410.72,
-    "t1": 462.11,
-    "t2": 465.0,
-    "expected_rr": 0.44,
-    "added_at_utc": "2026-12-25T19:11:31+00:00",
-    "trigger": "close above 447.54 on \u22651.2\u00d7 volume, or pullback to 21 EMA 429.77 that holds"
+    "expected_rr": 0.47,
+    "added_at_utc": "2026-12-29T20:37:43+00:00",
+    "trigger": "pullback toward 21 EMA 192.26 (currently 8.1% above)"
    },
    {
     "symbol": "DIS",
     "setup": "breakout_watch",
-    "price": 136.27,
-    "score": 71.8,
+    "price": 135.63,
+    "score": 72.0,
     "reasons": [
      "reward:risk 0.58 < 2.0",
-     "score 71.8 in watchlist band"
+     "score 72.0 in watchlist band"
     ],
-    "stop": 122.94,
-    "t1": 141.48,
-    "t2": 146.69,
+    "stop": 122.97,
+    "t1": 140.56,
+    "t2": 145.48,
     "expected_rr": 0.58,
-    "added_at_utc": "2026-12-25T19:11:27+00:00",
-    "trigger": "close above 136.64 on \u22651.2\u00d7 volume, or pullback to 21 EMA 128.93 that holds"
+    "added_at_utc": "2026-12-29T20:37:41+00:00",
+    "trigger": "close above 136.64 on \u22651.2\u00d7 volume, or pullback to 21 EMA 130.07 that holds"
+   },
+   {
+    "symbol": "TRGP",
+    "setup": "breakout_watch",
+    "price": 319.32,
+    "score": 71.5,
+    "reasons": [
+     "reward:risk 0.50 < 2.0",
+     "score 71.5 in watchlist band"
+    ],
+    "stop": 286.23,
+    "t1": 334.28,
+    "t2": 337.5,
+    "expected_rr": 0.5,
+    "added_at_utc": "2026-12-29T20:37:43+00:00",
+    "trigger": "close above 320.0 on \u22651.2\u00d7 volume, or pullback to 21 EMA 304.88 that holds"
    },
    {
     "symbol": "ANET",
     "setup": "extended",
-    "price": 234.54,
+    "price": 234.02,
     "score": 71.1,
     "reasons": [
      "no actionable setup (extended)",
      "reward:risk 0.57 < 2.0",
      "score 71.1 in watchlist band"
     ],
-    "stop": 182.07,
-    "t1": 254.73,
-    "t2": 274.93,
+    "stop": 185.2,
+    "t1": 252.78,
+    "t2": 271.53,
     "expected_rr": 0.57,
-    "added_at_utc": "2026-12-25T19:11:26+00:00",
-    "trigger": "pullback toward 21 EMA 206.9 (currently 13.4% above)"
+    "added_at_utc": "2026-12-29T20:37:39+00:00",
+    "trigger": "pullback toward 21 EMA 211.66 (currently 10.6% above)"
+   },
+   {
+    "symbol": "KMI",
+    "setup": "breakout_watch",
+    "price": 34.08,
+    "score": 70.4,
+    "reasons": [
+     "reward:risk 0.74 < 2.0",
+     "score 70.4 in watchlist band"
+    ],
+    "stop": 30.48,
+    "t1": 35.47,
+    "t2": 38.0,
+    "expected_rr": 0.74,
+    "added_at_utc": "2026-12-29T20:37:45+00:00",
+    "trigger": "close above 34.44 on \u22651.2\u00d7 volume, or pullback to 21 EMA 32.7 that holds"
    },
    {
     "symbol": "FTNT",
     "setup": "extended",
-    "price": 202.14,
-    "score": 70.5,
+    "price": 207.48,
+    "score": 70.2,
     "reasons": [
      "no actionable setup (extended)",
-     "reward:risk 0.75 < 2.0",
-     "score 70.5 in watchlist band"
+     "reward:risk 0.56 < 2.0",
+     "score 70.2 in watchlist band"
     ],
-    "stop": 163.06,
-    "t1": 221.69,
-    "t2": 241.23,
-    "expected_rr": 0.75,
-    "added_at_utc": "2026-12-25T19:11:25+00:00",
-    "trigger": "pullback toward 21 EMA 175.1 (currently 15.4% above)"
-   },
-   {
-    "symbol": "META",
-    "setup": "extended",
-    "price": 736.89,
-    "score": 69.9,
-    "reasons": [
-     "no actionable setup (extended)",
-     "reward:risk 0.91 < 2.0",
-     "score 69.9 in watchlist band"
-    ],
-    "stop": 651.17,
-    "t1": 779.22,
-    "t2": 850.0,
-    "expected_rr": 0.91,
-    "added_at_utc": "2026-12-25T19:11:29+00:00",
-    "trigger": "pullback toward 21 EMA 680.17 (currently 8.3% above)"
+    "stop": 163.45,
+    "t1": 223.88,
+    "t2": 240.29,
+    "expected_rr": 0.56,
+    "added_at_utc": "2026-12-29T20:37:39+00:00",
+    "trigger": "pullback toward 21 EMA 180.33 (currently 15.1% above)"
    },
    {
     "symbol": "CSCO",
     "setup": "extended",
-    "price": 133.23,
-    "score": 69.6,
+    "price": 135.21,
+    "score": 69.4,
     "reasons": [
      "no actionable setup (extended)",
-     "reward:risk 0.76 < 2.0",
-     "score 69.6 in watchlist band"
+     "reward:risk 0.65 < 2.0",
+     "score 69.4 in watchlist band"
     ],
-    "stop": 113.4,
-    "t1": 143.27,
-    "t2": 153.32,
-    "expected_rr": 0.76,
-    "added_at_utc": "2026-12-25T19:11:25+00:00",
-    "trigger": "pullback toward 21 EMA 118.94 (currently 12.0% above)"
-   },
-   {
-    "symbol": "AMT",
-    "setup": "new_52w_high",
-    "price": 204.29,
-    "score": 66.7,
-    "reasons": [
-     "reward:risk 0.62 < 2.0",
-     "score 66.7 in watchlist band"
-    ],
-    "stop": 186.23,
-    "t1": 211.46,
-    "t2": 219.5,
-    "expected_rr": 0.62,
-    "added_at_utc": "2026-12-25T19:11:31+00:00",
-    "trigger": "close above 204.29 on \u22651.2\u00d7 volume, or pullback to 21 EMA 193.22 that holds"
-   },
-   {
-    "symbol": "PANW",
-    "setup": "extended",
-    "price": 500.95,
-    "score": 65.8,
-    "reasons": [
-     "no actionable setup (extended)",
-     "reward:risk 0.77 < 2.0",
-     "score 65.8 in watchlist band"
-    ],
-    "stop": 414.96,
-    "t1": 545.18,
-    "t2": 589.42,
-    "expected_rr": 0.77,
-    "added_at_utc": "2026-12-25T19:11:25+00:00",
-    "trigger": "pullback toward 21 EMA 448.39 (currently 11.7% above)"
+    "stop": 114.89,
+    "t1": 143.96,
+    "t2": 152.7,
+    "expected_rr": 0.65,
+    "added_at_utc": "2026-12-29T20:37:38+00:00",
+    "trigger": "pullback toward 21 EMA 121.52 (currently 11.3% above)"
    },
    {
     "symbol": "SHOP",
     "setup": "extended",
-    "price": 179.99,
-    "score": 65.7,
+    "price": 176.42,
+    "score": 68.6,
     "reasons": [
      "no actionable setup (extended)",
-     "reward:risk 0.57 < 2.0",
-     "score 65.7 in watchlist band"
+     "reward:risk 0.94 < 2.0",
+     "score 68.6 in watchlist band"
     ],
-    "stop": 144.27,
+    "stop": 153.74,
     "t1": 184.5,
-    "t2": 216.42,
-    "expected_rr": 0.57,
-    "added_at_utc": "2026-12-25T19:11:26+00:00",
-    "trigger": "pullback toward 21 EMA 161.4 (currently 11.5% above)"
+    "t2": 210.69,
+    "expected_rr": 0.94,
+    "added_at_utc": "2026-12-29T20:37:41+00:00",
+    "trigger": "pullback toward 21 EMA 163.9 (currently 7.6% above)"
+   },
+   {
+    "symbol": "OKTA",
+    "setup": "extended",
+    "price": 242.79,
+    "score": 67.5,
+    "reasons": [
+     "no actionable setup (extended)",
+     "reward:risk 0.64 < 2.0",
+     "score 67.5 in watchlist band"
+    ],
+    "stop": 191.27,
+    "t1": 264.77,
+    "t2": 286.74,
+    "expected_rr": 0.64,
+    "added_at_utc": "2026-12-29T20:37:42+00:00",
+    "trigger": "pullback toward 21 EMA 217.89 (currently 11.4% above)"
+   },
+   {
+    "symbol": "AMT",
+    "setup": "breakout_watch",
+    "price": 201.45,
+    "score": 67.4,
+    "reasons": [
+     "reward:risk 1.00 < 2.0",
+     "score 67.4 in watchlist band"
+    ],
+    "stop": 189.1,
+    "t1": 208.12,
+    "t2": 219.5,
+    "expected_rr": 1.0,
+    "added_at_utc": "2026-12-29T20:37:48+00:00",
+    "trigger": "close above 205.38 on \u22651.2\u00d7 volume, or pullback to 21 EMA 194.88 that holds"
+   },
+   {
+    "symbol": "PANW",
+    "setup": "extended",
+    "price": 508.29,
+    "score": 65.6,
+    "reasons": [
+     "no actionable setup (extended)",
+     "reward:risk 0.65 < 2.0",
+     "score 65.6 in watchlist band"
+    ],
+    "stop": 415.52,
+    "t1": 548.07,
+    "t2": 587.85,
+    "expected_rr": 0.65,
+    "added_at_utc": "2026-12-29T20:37:37+00:00",
+    "trigger": "pullback toward 21 EMA 458.11 (currently 10.9% above)"
    }
   ],
   "rejected": [
-   "OKTA",
+   "NUE",
    "ZS",
    "NET"
   ],
   "errors": [],
   "regime": {
    "regime": "balanced",
-   "score": 56.9,
-   "computed_at_utc": "2026-12-25T19:11:23+00:00",
-   "as_of_close": "2026-12-24",
+   "score": 53.5,
+   "computed_at_utc": "2026-12-29T20:37:36+00:00",
+   "as_of_close": "2026-12-29",
    "facts": {
     "SPY": {
-     "close": 740.23,
-     "ema21": 723.18,
-     "ema48": 731.97,
-     "ema200": 731.79,
+     "close": 736.47,
+     "ema21": 725.66,
+     "ema48": 732.41,
+     "ema200": 731.71,
      "above21": true,
      "above48": true,
      "above200": true,
      "ema21_gt_48": false,
-     "pct_from_52w_high": -4.99,
-     "ret_1m_pct": 3.32,
-     "as_of": "2026-12-24"
+     "pct_from_52w_high": -5.47,
+     "ret_1m_pct": 1.45,
+     "as_of": "2026-12-29"
     },
     "QQQ": {
-     "close": 680.84,
-     "ema21": 660.81,
-     "ema48": 670.84,
-     "ema200": 679.49,
+     "close": 674.85,
+     "ema21": 663.57,
+     "ema48": 671.31,
+     "ema200": 679.2,
      "above21": true,
      "above48": true,
-     "above200": true,
+     "above200": false,
      "ema21_gt_48": false,
-     "pct_from_52w_high": -10.6,
-     "ret_1m_pct": 6.88,
-     "as_of": "2026-12-24"
+     "pct_from_52w_high": -11.38,
+     "ret_1m_pct": 3.85,
+     "as_of": "2026-12-29"
     },
     "IWM": {
-     "close": 268.07,
-     "ema21": 267.12,
-     "ema48": 270.94,
-     "ema200": 274.74,
-     "above21": true,
+     "close": 266.59,
+     "ema21": 267.08,
+     "ema48": 270.62,
+     "ema200": 274.46,
+     "above21": false,
      "above48": false,
      "above200": false,
      "ema21_gt_48": false,
-     "pct_from_52w_high": -11.57,
-     "ret_1m_pct": 0.76,
-     "as_of": "2026-12-24"
+     "pct_from_52w_high": -12.06,
+     "ret_1m_pct": -2.23,
+     "as_of": "2026-12-29"
     },
     "SOXX": {
-     "close": 141.76,
-     "ema21": 140.35,
-     "ema48": 146.75,
-     "ema200": 153.93,
-     "above21": true,
+     "close": 139.98,
+     "ema21": 140.5,
+     "ema48": 146.31,
+     "ema200": 153.66,
+     "above21": false,
      "above48": false,
      "above200": false,
      "ema21_gt_48": false,
-     "pct_from_52w_high": -35.02,
-     "ret_1m_pct": 10.39,
-     "as_of": "2026-12-24"
+     "pct_from_52w_high": -35.84,
+     "ret_1m_pct": 4.57,
+     "as_of": "2026-12-29"
     },
     "DIA": {
-     "close": 504.53,
-     "ema21": 498.0,
-     "ema48": 503.98,
-     "ema200": 505.33,
+     "close": 504.21,
+     "ema21": 499.07,
+     "ema48": 503.99,
+     "ema200": 505.11,
      "above21": true,
      "above48": true,
      "above200": false,
      "ema21_gt_48": false,
-     "pct_from_52w_high": -7.09,
-     "ret_1m_pct": 1.19,
-     "as_of": "2026-12-24"
+     "pct_from_52w_high": -7.15,
+     "ret_1m_pct": -0.44,
+     "as_of": "2026-12-29"
     },
-    "VIX": 14.82,
-    "breadth_pct_above_48ema": 59.5
+    "VIX": 15.52,
+    "breadth_pct_above_48ema": 62.0
    },
    "sector_1m_returns": {
-    "Communication": 13.37,
-    "Semiconductors": 10.39,
-    "Technology": 6.83,
-    "Industrials": 5.33,
-    "Real Estate": 4.95,
-    "Energy": 3.38,
-    "Utilities": 1.49,
-    "Consumer Discretionary": 1.33,
-    "Financials": 0.37,
-    "Materials": -0.06,
-    "Health Care": -1.36,
-    "Consumer Staples": -2.15
+    "Communication": 8.3,
+    "Semiconductors": 4.57,
+    "Technology": 4.02,
+    "Energy": 3.06,
+    "Real Estate": 2.67,
+    "Industrials": 2.58,
+    "Utilities": 0.52,
+    "Health Care": -0.91,
+    "Consumer Discretionary": -1.06,
+    "Financials": -1.64,
+    "Consumer Staples": -2.8,
+    "Materials": -3.38
    },
    "leaders": [
     "Communication",
     "Semiconductors",
     "Technology",
-    "Industrials"
+    "Energy"
    ],
    "laggards": [
-    "Materials",
-    "Health Care",
+    "Financials",
     "Consumer Staples",
+    "Materials",
     "Semiconductors"
    ],
    "notes": [
@@ -3804,10 +4193,10 @@
   },
   "evaluated": 18,
   "data_quality": "ok",
-  "finished_at_utc": "2026-12-25T19:11:32+00:00",
+  "finished_at_utc": "2026-12-29T20:37:48+00:00",
   "proposal_symbols": []
  },
- "last_monitor": "2026-12-25T19:11:15+00:00",
+ "last_monitor": "2026-12-29T20:37:26+00:00",
  "reports": {
   "daily": [
    {
@@ -3898,321 +4287,14 @@
  "fingerprints": [],
  "last_candidates": [
   {
-   "symbol": "CME",
-   "name": "CME Group Inc.",
-   "sector": "Financials",
-   "price": 321.96,
-   "setup": "pullback_to_21ema",
-   "score": 75.6,
-   "factors": {
-    "regime": 65,
-    "business_quality": 80,
-    "financial_strength": 75,
-    "growth": 80,
-    "moat": 80,
-    "valuation": 60,
-    "technical": 100.0,
-    "catalyst": 60,
-    "institutional": 85,
-    "liquidity": 95,
-    "reward_risk": 38.5
-   },
-   "penalties": [],
-   "notes": [
-    "above 21/48/200 EMA",
-    "RS 3m +26.9% vs SPY",
-    "within 3% of 52-week high",
-    "accumulation: more high-volume up days"
-   ],
-   "bear_case": [
-    "Reward:risk 0.7 is below the 2.0 minimum at a 5.8% stop"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "reward:risk 0.74 < 2.0"
-   ],
-   "tech": {
-    "symbol": "CME",
-    "as_of": "2026-12-24",
-    "price": 321.96,
-    "ema21": 314.4,
-    "ema48": 307.03,
-    "ema200": 285.25,
-    "ema21_slope_5d": 1.87,
-    "atr14": 4.64,
-    "atr_pct": 1.44,
-    "ext_vs_21ema_pct": 2.4,
-    "pct_from_52w_high": -0.38,
-    "hi52": 323.17,
-    "low10": 304.27,
-    "low20": 304.27,
-    "rs_1m_pct": 1.18,
-    "rs_3m_pct": 26.95,
-    "vol_ratio_last": 0.21,
-    "up_days_high_vol_20": 5,
-    "down_days_high_vol_20": 2,
-    "avg_dollar_volume": 657473855.0,
-    "above_all_emas": true,
-    "setup": "pullback_to_21ema",
-    "post_earnings": null,
-    "stop": 303.11,
-    "stop_pct": 5.85,
-    "t1": 331.25,
-    "t2": 340.54,
-    "ret_1m_pct": 4.53,
-    "ret_3m_pct": 22.23,
-    "t2_source": "4xATR",
-    "rr_t1": 0.49,
-    "rr_t2": 0.99,
-    "expected_rr": 0.74,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-02-03",
-    "last": "2026-10-21",
-    "surprise": {
-     "eps_estimate": 2.99,
-     "eps_actual": 3.02,
-     "surprise_pct": 1.02
-    },
-    "inside_window": false,
-    "days_to_next": 28
-   },
-   "expected_rr": 0.74,
-   "stop": 303.11,
-   "stop_pct": 5.85,
-   "t1": 331.25,
-   "t2": 340.54,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 115240394752,
-    "forwardPE": 24.316412,
-    "revenueGrowth": 0.13,
-    "profitMargins": 0.63482,
-    "debtToEquity": 14.507,
-    "targetMedianPrice": 330.0,
-    "recommendationMean": 2.41176,
-    "heldPercentInstitutions": 0.925
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:32+00:00"
-  },
-  {
-   "symbol": "CTAS",
-   "name": "Cintas Corporation",
-   "sector": "Industrials",
-   "price": 228.32,
-   "setup": "pullback_to_21ema",
-   "score": 74.5,
-   "factors": {
-    "regime": 75,
-    "business_quality": 80,
-    "financial_strength": 75,
-    "growth": 70,
-    "moat": 72,
-    "valuation": 50,
-    "technical": 95.0,
-    "catalyst": 80,
-    "institutional": 65,
-    "liquidity": 85,
-    "reward_risk": 37.5
-   },
-   "penalties": [],
-   "notes": [
-    "Industrials is a leading sector",
-    "above 21/48/200 EMA",
-    "RS 3m +18.9% vs SPY",
-    "within 3% of 52-week high",
-    "distribution: more high-volume down days",
-    "post-earnings reaction +3.6% on 1.42x volume"
-   ],
-   "bear_case": [
-    "Reward:risk 0.7 is below the 2.0 minimum at a 6.8% stop"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "reward:risk 0.70 < 2.0",
-    "score 74.5 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "CTAS",
-    "as_of": "2026-12-24",
-    "price": 228.32,
-    "ema21": 223.02,
-    "ema48": 219.72,
-    "ema200": 202.97,
-    "ema21_slope_5d": 1.36,
-    "atr14": 4.55,
-    "atr_pct": 1.99,
-    "ext_vs_21ema_pct": 2.38,
-    "pct_from_52w_high": -1.98,
-    "hi52": 232.93,
-    "low10": 213.87,
-    "low20": 213.87,
-    "rs_1m_pct": -2.12,
-    "rs_3m_pct": 18.9,
-    "vol_ratio_last": 0.27,
-    "up_days_high_vol_20": 2,
-    "down_days_high_vol_20": 7,
-    "avg_dollar_volume": 491546491.0,
-    "above_all_emas": true,
-    "setup": "pullback_to_21ema",
-    "post_earnings": {
-     "reaction_date": "2026-12-17",
-     "reaction_chg_pct": 3.58,
-     "reaction_vol_ratio": 1.42,
-     "reaction_low": 217.8800048828125,
-     "holding_above_low": true
-    },
-    "stop": 212.73,
-    "stop_pct": 6.83,
-    "t1": 237.42,
-    "t2": 241.0,
-    "ret_1m_pct": 1.13,
-    "ret_3m_pct": 14.47,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.58,
-    "rr_t2": 0.81,
-    "expected_rr": 0.7,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-03-24",
-    "last": "2026-12-17",
-    "surprise": {
-     "eps_estimate": 1.36,
-     "eps_actual": 1.41,
-     "surprise_pct": 3.32
-    },
-    "inside_window": false,
-    "days_to_next": 63
-   },
-   "expected_rr": 0.7,
-   "stop": 212.73,
-   "stop_pct": 6.83,
-   "t1": 237.42,
-   "t2": 241.0,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 90691903488,
-    "forwardPE": 36.507835,
-    "revenueGrowth": 0.095,
-    "profitMargins": 0.17879999,
-    "debtToEquity": 59.154,
-    "targetMedianPrice": 241.0,
-    "recommendationMean": 2.2,
-    "heldPercentInstitutions": 0.70344
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:29+00:00"
-  },
-  {
-   "symbol": "EXPD",
-   "name": "Expeditors International of Washington, Inc.",
-   "sector": "Industrials",
-   "price": 202.91,
-   "setup": "pullback_to_21ema",
-   "score": 74.1,
-   "factors": {
-    "regime": 75,
-    "business_quality": 70,
-    "financial_strength": 85,
-    "growth": 90,
-    "moat": 55,
-    "valuation": 50,
-    "technical": 100.0,
-    "catalyst": 55,
-    "institutional": 85,
-    "liquidity": 85,
-    "reward_risk": 35.5
-   },
-   "penalties": [],
-   "notes": [
-    "Industrials is a leading sector",
-    "above 21/48/200 EMA",
-    "RS 3m +12.9% vs SPY",
-    "accumulation: more high-volume up days"
-   ],
-   "bear_case": [
-    "Reward:risk 0.6 is below the 2.0 minimum at a 5.3% stop"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "reward:risk 0.62 < 2.0",
-    "score 74.1 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "EXPD",
-    "as_of": "2026-12-24",
-    "price": 202.91,
-    "ema21": 199.91,
-    "ema48": 197.26,
-    "ema200": 180.28,
-    "ema21_slope_5d": 0.6,
-    "atr14": 4.0,
-    "atr_pct": 1.97,
-    "ext_vs_21ema_pct": 1.5,
-    "pct_from_52w_high": -3.09,
-    "hi52": 209.38,
-    "low10": 193.08,
-    "low20": 193.08,
-    "rs_1m_pct": -0.31,
-    "rs_3m_pct": 12.88,
-    "vol_ratio_last": 0.18,
-    "up_days_high_vol_20": 2,
-    "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 269578520.0,
-    "above_all_emas": true,
-    "setup": "pullback_to_21ema",
-    "post_earnings": null,
-    "stop": 192.08,
-    "stop_pct": 5.34,
-    "t1": 209.38,
-    "t2": 210.0,
-    "ret_1m_pct": 3.0,
-    "ret_3m_pct": 8.68,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.6,
-    "rr_t2": 0.65,
-    "expected_rr": 0.62,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-02-16",
-    "last": "2026-11-03",
-    "surprise": {
-     "eps_estimate": 2.23,
-     "eps_actual": 2.65,
-     "surprise_pct": 18.94
-    },
-    "inside_window": false,
-    "days_to_next": 37
-   },
-   "expected_rr": 0.62,
-   "stop": 192.08,
-   "stop_pct": 5.34,
-   "t1": 209.38,
-   "t2": 210.0,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 26197846016,
-    "forwardPE": 21.038912,
-    "revenueGrowth": 0.419,
-    "profitMargins": 0.07858,
-    "debtToEquity": 24.569,
-    "targetMedianPrice": 210.0,
-    "recommendationMean": null,
-    "heldPercentInstitutions": 0.99367994
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:29+00:00"
-  },
-  {
    "symbol": "REGN",
    "name": "Regeneron Pharmaceuticals, Inc.",
    "sector": "Health Care",
-   "price": 1049.51,
+   "price": 1052.42,
    "setup": "breakout_watch",
-   "score": 73.9,
+   "score": 75.1,
    "factors": {
-    "regime": 50,
+    "regime": 65,
     "business_quality": 80,
     "financial_strength": 85,
     "growth": 90,
@@ -4222,7 +4304,7 @@
     "catalyst": 65,
     "institutional": 85,
     "liquidity": 95,
-    "reward_risk": 50.25
+    "reward_risk": 46.75
    },
    "penalties": [
     [
@@ -4231,56 +4313,54 @@
     ]
    ],
    "notes": [
-    "Health Care is a lagging sector",
     "above 21/48/200 EMA",
-    "RS 3m +38.5% vs SPY",
+    "RS 3m +45.2% vs SPY",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: new high on light volume",
-    "Reward:risk 1.2 is below the 2.0 minimum at a 5.5% stop",
+    "Reward:risk 1.1 is below the 2.0 minimum at a 5.7% stop",
     "Valuation offers little cushion if growth disappoints"
    ],
    "decision": "WATCHLIST",
    "reasons": [
-    "reward:risk 1.21 < 2.0",
-    "score 73.9 in watchlist band"
+    "reward:risk 1.07 < 2.0"
    ],
    "tech": {
     "symbol": "REGN",
-    "as_of": "2026-12-24",
-    "price": 1049.51,
-    "ema21": 1013.83,
-    "ema48": 958.13,
-    "ema200": 826.51,
-    "ema21_slope_5d": 14.75,
-    "atr14": 23.36,
-    "atr_pct": 2.23,
-    "ext_vs_21ema_pct": 3.52,
-    "pct_from_52w_high": -1.73,
+    "as_of": "2026-12-29",
+    "price": 1052.42,
+    "ema21": 1019.5,
+    "ema48": 965.19,
+    "ema200": 830.51,
+    "ema21_slope_5d": 15.07,
+    "atr14": 21.59,
+    "atr_pct": 2.05,
+    "ext_vs_21ema_pct": 3.23,
+    "pct_from_52w_high": -1.46,
     "hi52": 1068.0,
     "low10": 997.47,
-    "low20": 964.81,
-    "rs_1m_pct": 2.91,
-    "rs_3m_pct": 38.47,
-    "vol_ratio_last": 0.29,
+    "low20": 969.6,
+    "rs_1m_pct": 4.56,
+    "rs_3m_pct": 45.18,
+    "vol_ratio_last": 0.36,
     "up_days_high_vol_20": 5,
-    "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 947791500.0,
+    "down_days_high_vol_20": 0,
+    "avg_dollar_volume": 934559523.0,
     "above_all_emas": true,
     "setup": "breakout_watch",
     "post_earnings": null,
-    "stop": 991.63,
-    "stop_pct": 5.51,
-    "t1": 1096.23,
-    "t2": 1142.96,
-    "ret_1m_pct": 6.32,
-    "ret_3m_pct": 33.32,
+    "stop": 992.07,
+    "stop_pct": 5.73,
+    "t1": 1095.59,
+    "t2": 1138.76,
+    "ret_1m_pct": 6.08,
+    "ret_3m_pct": 40.37,
     "t2_source": "4xATR",
-    "rr_t1": 0.81,
-    "rr_t2": 1.61,
-    "expected_rr": 1.21,
+    "rr_t1": 0.72,
+    "rr_t2": 1.43,
+    "expected_rr": 1.07,
     "data_quality": "ok"
    },
    "earnings": {
@@ -4292,17 +4372,17 @@
      "surprise_pct": 23.54
     },
     "inside_window": false,
-    "days_to_next": 25
+    "days_to_next": 23
    },
-   "expected_rr": 1.21,
-   "stop": 991.63,
-   "stop_pct": 5.51,
-   "t1": 1096.23,
-   "t2": 1142.96,
+   "expected_rr": 1.07,
+   "stop": 992.07,
+   "stop_pct": 5.73,
+   "t1": 1095.59,
+   "t2": 1138.76,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 108569559040,
-    "forwardPE": 14.438192,
+    "marketCap": 108836454400,
+    "forwardPE": 14.435611,
     "revenueGrowth": 0.363,
     "profitMargins": 0.28511998,
     "debtToEquity": 8.081,
@@ -4310,114 +4390,312 @@
     "recommendationMean": 1.7931,
     "heldPercentInstitutions": 0.92003
    },
-   "evaluated_at_utc": "2026-12-25T19:11:30+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:47+00:00"
   },
   {
-   "symbol": "EMR",
-   "name": "Emerson Electric Co.",
-   "sector": "Industrials",
-   "price": 164.39,
+   "symbol": "SPOT",
+   "name": "Spotify Technology S.A.",
+   "sector": "Communication",
+   "price": 625.37,
    "setup": "pullback_to_21ema",
-   "score": 72.9,
+   "score": 74.4,
    "factors": {
     "regime": 75,
-    "business_quality": 70,
-    "financial_strength": 65,
-    "growth": 70,
-    "moat": 62,
+    "business_quality": 80,
+    "financial_strength": 85,
+    "growth": 65,
+    "moat": 80,
     "valuation": 70,
-    "technical": 100.0,
-    "catalyst": 60,
-    "institutional": 75,
+    "technical": 95.0,
+    "catalyst": 55,
+    "institutional": 65,
     "liquidity": 95,
-    "reward_risk": 47.5
+    "reward_risk": 44.75
    },
    "penalties": [],
    "notes": [
-    "Industrials is a leading sector",
+    "Communication is a leading sector",
     "above 21/48/200 EMA",
-    "RS 3m +8.3% vs SPY"
+    "RS 3m +31.0% vs SPY"
    ],
    "bear_case": [
-    "Reward:risk 1.1 is below the 2.0 minimum at a 9.3% stop"
+    "Reward:risk 1.0 is below the 2.0 minimum at a 8.3% stop"
    ],
    "decision": "WATCHLIST",
    "reasons": [
-    "reward:risk 1.10 < 2.0",
-    "score 72.9 in watchlist band"
+    "reward:risk 0.99 < 2.0",
+    "score 74.4 in watchlist band"
    ],
    "tech": {
-    "symbol": "EMR",
-    "as_of": "2026-12-24",
-    "price": 164.39,
-    "ema21": 160.97,
-    "ema48": 160.6,
-    "ema200": 152.07,
-    "ema21_slope_5d": 1.4,
-    "atr14": 4.19,
-    "atr_pct": 2.55,
-    "ext_vs_21ema_pct": 2.12,
-    "pct_from_52w_high": -4.59,
-    "hi52": 172.29,
-    "low10": 150.17,
-    "low20": 150.17,
-    "rs_1m_pct": 1.36,
-    "rs_3m_pct": 8.3,
-    "vol_ratio_last": 0.26,
-    "up_days_high_vol_20": 5,
-    "down_days_high_vol_20": 5,
-    "avg_dollar_volume": 504474112.0,
+    "symbol": "SPOT",
+    "as_of": "2026-12-29",
+    "price": 625.37,
+    "ema21": 615.89,
+    "ema48": 599.8,
+    "ema200": 548.77,
+    "ema21_slope_5d": 2.5,
+    "atr14": 17.39,
+    "atr_pct": 2.78,
+    "ext_vs_21ema_pct": 1.54,
+    "pct_from_52w_high": -4.89,
+    "hi52": 657.49,
+    "low10": 578.04,
+    "low20": 578.04,
+    "rs_1m_pct": -0.64,
+    "rs_3m_pct": 31.02,
+    "vol_ratio_last": 0.36,
+    "up_days_high_vol_20": 1,
+    "down_days_high_vol_20": 2,
+    "avg_dollar_volume": 938547784.0,
     "above_all_emas": true,
     "setup": "pullback_to_21ema",
     "post_earnings": null,
-    "stop": 149.12,
-    "stop_pct": 9.29,
-    "t1": 172.29,
-    "t2": 190.0,
-    "ret_1m_pct": 4.72,
-    "ret_3m_pct": 4.26,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.52,
-    "rr_t2": 1.68,
-    "expected_rr": 1.1,
+    "stop": 573.69,
+    "stop_pct": 8.26,
+    "t1": 657.49,
+    "t2": 694.93,
+    "ret_1m_pct": 0.8,
+    "ret_3m_pct": 26.68,
+    "t2_source": "4xATR",
+    "rr_t1": 0.62,
+    "rr_t2": 1.35,
+    "expected_rr": 0.99,
     "data_quality": "ok"
    },
    "earnings": {
-    "next": "2027-02-02",
-    "last": "2026-11-04",
+    "next": "2027-02-09",
+    "last": "2026-10-22",
     "surprise": {
-     "eps_estimate": 1.85,
-     "eps_actual": 1.86,
-     "surprise_pct": 0.48
+     "eps_estimate": 2.81,
+     "eps_actual": 2.48,
+     "surprise_pct": -11.64
     },
     "inside_window": false,
-    "days_to_next": 27
+    "days_to_next": 30
    },
-   "expected_rr": 1.1,
-   "stop": 149.12,
-   "stop_pct": 9.29,
-   "t1": 172.29,
-   "t2": 190.0,
+   "expected_rr": 0.99,
+   "stop": 573.69,
+   "stop_pct": 8.26,
+   "t1": 657.49,
+   "t2": 694.93,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 90256179200,
-    "forwardPE": 20.424494,
-    "revenueGrowth": 0.071,
-    "profitMargins": 0.14177,
-    "debtToEquity": 62.001,
-    "targetMedianPrice": 190.0,
-    "recommendationMean": 2.03333,
-    "heldPercentInstitutions": 0.85199
+    "marketCap": 128535625728,
+    "forwardPE": 36.420963,
+    "revenueGrowth": 0.163,
+    "profitMargins": 0.15726,
+    "debtToEquity": 5.171,
+    "targetMedianPrice": 641.4294,
+    "recommendationMean": 1.72093,
+    "heldPercentInstitutions": 0.7048
    },
-   "evaluated_at_utc": "2026-12-25T19:11:30+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:44+00:00"
+  },
+  {
+   "symbol": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "sector": "Energy",
+   "price": 317.78,
+   "setup": "pullback_to_21ema",
+   "score": 74.2,
+   "factors": {
+    "regime": 75,
+    "business_quality": 80,
+    "financial_strength": 50,
+    "growth": 90,
+    "moat": 62,
+    "valuation": 75,
+    "technical": 100.0,
+    "catalyst": 55,
+    "institutional": 75,
+    "liquidity": 95,
+    "reward_risk": 46.0
+   },
+   "penalties": [],
+   "notes": [
+    "Energy is a leading sector",
+    "above 21/48/200 EMA",
+    "RS 3m +23.2% vs SPY"
+   ],
+   "bear_case": [
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.4% stop"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "reward:risk 1.04 < 2.0",
+    "score 74.2 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "LNG",
+    "as_of": "2026-12-29",
+    "price": 317.78,
+    "ema21": 311.46,
+    "ema48": 304.65,
+    "ema200": 272.38,
+    "ema21_slope_5d": 1.45,
+    "atr14": 7.26,
+    "atr_pct": 2.29,
+    "ext_vs_21ema_pct": 2.03,
+    "pct_from_52w_high": -3.7,
+    "hi52": 329.99,
+    "low10": 299.28,
+    "low20": 299.28,
+    "rs_1m_pct": 2.69,
+    "rs_3m_pct": 23.24,
+    "vol_ratio_last": 0.18,
+    "up_days_high_vol_20": 2,
+    "down_days_high_vol_20": 3,
+    "avg_dollar_volume": 1057377355.0,
+    "above_all_emas": true,
+    "setup": "pullback_to_21ema",
+    "post_earnings": null,
+    "stop": 297.46,
+    "stop_pct": 6.39,
+    "t1": 329.99,
+    "t2": 348.0,
+    "ret_1m_pct": 4.18,
+    "ret_3m_pct": 19.16,
+    "t2_source": "analyst_median_target",
+    "rr_t1": 0.6,
+    "rr_t2": 1.49,
+    "expected_rr": 1.04,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-02-25",
+    "last": "2026-10-29",
+    "surprise": {
+     "eps_estimate": 4.73,
+     "eps_actual": 3.62,
+     "surprise_pct": -23.3
+    },
+    "inside_window": false,
+    "days_to_next": 42
+   },
+   "expected_rr": 1.04,
+   "stop": 297.46,
+   "stop_pct": 6.39,
+   "t1": 329.99,
+   "t2": 348.0,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 64875589632,
+    "forwardPE": 13.809717,
+    "revenueGrowth": 0.399,
+    "profitMargins": 0.134,
+    "debtToEquity": 231.295,
+    "targetMedianPrice": 348.0,
+    "recommendationMean": 1.59091,
+    "heldPercentInstitutions": 0.94541
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:45+00:00"
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Technology",
+   "price": 343.29,
+   "setup": "pullback_to_21ema",
+   "score": 73.7,
+   "factors": {
+    "regime": 75,
+    "business_quality": 90,
+    "financial_strength": 65,
+    "growth": 70,
+    "moat": 80,
+    "valuation": 50,
+    "technical": 95.0,
+    "catalyst": 60,
+    "institutional": 65,
+    "liquidity": 95,
+    "reward_risk": 44.25
+   },
+   "penalties": [],
+   "notes": [
+    "Technology is a leading sector",
+    "above 21/48/200 EMA",
+    "RS 3m +7.9% vs SPY"
+   ],
+   "bear_case": [
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.3% stop"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "reward:risk 0.97 < 2.0",
+    "score 73.7 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "AAPL",
+    "as_of": "2026-12-29",
+    "price": 343.29,
+    "ema21": 342.41,
+    "ema48": 342.37,
+    "ema200": 319.27,
+    "ema21_slope_5d": 0.62,
+    "atr14": 6.11,
+    "atr_pct": 1.78,
+    "ext_vs_21ema_pct": 0.26,
+    "pct_from_52w_high": -4.86,
+    "hi52": 360.83,
+    "low10": 323.2,
+    "low20": 323.2,
+    "rs_1m_pct": -5.62,
+    "rs_3m_pct": 7.87,
+    "vol_ratio_last": 0.28,
+    "up_days_high_vol_20": 2,
+    "down_days_high_vol_20": 2,
+    "avg_dollar_volume": 15709688865.0,
+    "above_all_emas": true,
+    "setup": "pullback_to_21ema",
+    "post_earnings": null,
+    "stop": 321.67,
+    "stop_pct": 6.3,
+    "t1": 360.83,
+    "t2": 367.75,
+    "ret_1m_pct": -4.25,
+    "ret_3m_pct": 4.3,
+    "t2_source": "4xATR",
+    "rr_t1": 0.81,
+    "rr_t2": 1.13,
+    "expected_rr": 0.97,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-01-28",
+    "last": "2026-11-02",
+    "surprise": {
+     "eps_estimate": 1.98,
+     "eps_actual": 2.1,
+     "surprise_pct": 5.8
+    },
+    "inside_window": false,
+    "days_to_next": 22
+   },
+   "expected_rr": 0.97,
+   "stop": 321.67,
+   "stop_pct": 6.3,
+   "t1": 360.83,
+   "t2": 367.75,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 4988389556224,
+    "forwardPE": 32.466373,
+    "revenueGrowth": 0.117,
+    "profitMargins": 0.27604,
+    "debtToEquity": 84.286,
+    "targetMedianPrice": 360.0,
+    "recommendationMean": 2.15909,
+    "heldPercentInstitutions": 0.66536003
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:46+00:00"
   },
   {
    "symbol": "PLTR",
    "name": "Palantir Technologies Inc.",
    "sector": "Technology",
-   "price": 208.16,
+   "price": 207.89,
    "setup": "extended",
-   "score": 72.6,
+   "score": 72.7,
    "factors": {
     "regime": 75,
     "business_quality": 90,
@@ -4429,7 +4707,7 @@
     "catalyst": 65,
     "institutional": 75,
     "liquidity": 95,
-    "reward_risk": 30.75
+    "reward_risk": 31.75
    },
    "penalties": [
     [
@@ -4440,56 +4718,56 @@
    "notes": [
     "Technology is a leading sector",
     "above 21/48/200 EMA",
-    "RS 3m +14.0% vs SPY",
-    "extended 10.1% above 21 EMA",
+    "RS 3m +15.0% vs SPY",
+    "extended 8.1% above 21 EMA",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Reward:risk 0.4 is below the 2.0 minimum at a 17.8% stop",
+    "Reward:risk 0.5 is below the 2.0 minimum at a 16.4% stop",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "WATCHLIST",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.43 < 2.0",
-    "score 72.6 in watchlist band"
+    "reward:risk 0.47 < 2.0",
+    "score 72.7 in watchlist band"
    ],
    "tech": {
     "symbol": "PLTR",
-    "as_of": "2026-12-24",
-    "price": 208.16,
-    "ema21": 189.09,
-    "ema48": 182.63,
-    "ema200": 169.72,
-    "ema21_slope_5d": 10.8,
-    "atr14": 7.79,
-    "atr_pct": 3.74,
-    "ext_vs_21ema_pct": 10.09,
-    "pct_from_52w_high": -2.24,
+    "as_of": "2026-12-29",
+    "price": 207.89,
+    "ema21": 192.26,
+    "ema48": 184.61,
+    "ema200": 170.1,
+    "ema21_slope_5d": 9.21,
+    "atr14": 7.22,
+    "atr_pct": 3.47,
+    "ext_vs_21ema_pct": 8.13,
+    "pct_from_52w_high": -2.37,
     "hi52": 212.94,
-    "low10": 173.11,
-    "low20": 164.8,
-    "rs_1m_pct": 25.0,
-    "rs_3m_pct": 13.99,
-    "vol_ratio_last": 0.34,
+    "low10": 175.5,
+    "low20": 170.65,
+    "rs_1m_pct": 19.02,
+    "rs_3m_pct": 15.0,
+    "vol_ratio_last": 0.38,
     "up_days_high_vol_20": 2,
-    "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 4708847809.0,
+    "down_days_high_vol_20": 0,
+    "avg_dollar_volume": 4584794820.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 171.16,
-    "stop_pct": 17.77,
+    "stop": 173.7,
+    "stop_pct": 16.45,
     "t1": 212.94,
     "t2": 235.0,
-    "ret_1m_pct": 29.15,
-    "ret_3m_pct": 9.75,
+    "ret_1m_pct": 20.75,
+    "ret_3m_pct": 11.19,
     "t2_source": "analyst_median_target",
-    "rr_t1": 0.13,
-    "rr_t2": 0.73,
-    "expected_rr": 0.43,
+    "rr_t1": 0.15,
+    "rr_t2": 0.79,
+    "expected_rr": 0.47,
     "data_quality": "ok"
    },
    "earnings": {
@@ -4501,145 +4779,40 @@
      "surprise_pct": 8.41
     },
     "inside_window": false,
-    "days_to_next": 26
+    "days_to_next": 24
    },
-   "expected_rr": 0.43,
-   "stop": 171.16,
-   "stop_pct": 17.77,
+   "expected_rr": 0.47,
+   "stop": 173.7,
+   "stop_pct": 16.45,
    "t1": 212.94,
    "t2": 235.0,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 501561032704,
-    "forwardPE": 81.11763,
+    "marketCap": 500970684416,
+    "forwardPE": 80.982704,
     "revenueGrowth": 0.959,
     "profitMargins": 0.50343,
     "debtToEquity": 1.986,
     "targetMedianPrice": 235.0,
     "recommendationMean": 1.73684,
-    "heldPercentInstitutions": 0.66793996
+    "heldPercentInstitutions": 0.66803
    },
-   "evaluated_at_utc": "2026-12-25T19:11:28+00:00"
-  },
-  {
-   "symbol": "V",
-   "name": "Visa Inc.",
-   "sector": "Financials",
-   "price": 447.41,
-   "setup": "breakout_watch",
-   "score": 72.4,
-   "factors": {
-    "regime": 65,
-    "business_quality": 90,
-    "financial_strength": 65,
-    "growth": 80,
-    "moat": 80,
-    "valuation": 65,
-    "technical": 100.0,
-    "catalyst": 65,
-    "institutional": 75,
-    "liquidity": 95,
-    "reward_risk": 31.0
-   },
-   "penalties": [
-    [
-     "new high on light volume",
-     3
-    ]
-   ],
-   "notes": [
-    "above 21/48/200 EMA",
-    "RS 3m +26.7% vs SPY",
-    "within 3% of 52-week high"
-   ],
-   "bear_case": [
-    "Penalty: new high on light volume",
-    "Reward:risk 0.4 is below the 2.0 minimum at a 8.2% stop"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "reward:risk 0.44 < 2.0",
-    "score 72.4 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "V",
-    "as_of": "2026-12-24",
-    "price": 447.41,
-    "ema21": 429.77,
-    "ema48": 418.8,
-    "ema200": 377.92,
-    "ema21_slope_5d": 5.29,
-    "atr14": 7.35,
-    "atr_pct": 1.64,
-    "ext_vs_21ema_pct": 4.1,
-    "pct_from_52w_high": -0.03,
-    "hi52": 447.54,
-    "low10": 412.56,
-    "low20": 412.56,
-    "rs_1m_pct": 3.9,
-    "rs_3m_pct": 26.73,
-    "vol_ratio_last": 0.29,
-    "up_days_high_vol_20": 2,
-    "down_days_high_vol_20": 3,
-    "avg_dollar_volume": 3081037091.0,
-    "above_all_emas": true,
-    "setup": "breakout_watch",
-    "post_earnings": null,
-    "stop": 410.72,
-    "stop_pct": 8.2,
-    "t1": 462.11,
-    "t2": 465.0,
-    "ret_1m_pct": 7.35,
-    "ret_3m_pct": 22.01,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.4,
-    "rr_t2": 0.48,
-    "expected_rr": 0.44,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-01-26",
-    "last": "2026-10-27",
-    "surprise": {
-     "eps_estimate": 3.44,
-     "eps_actual": 3.48,
-     "surprise_pct": 1.14
-    },
-    "inside_window": false,
-    "days_to_next": 22
-   },
-   "expected_rr": 0.44,
-   "stop": 410.72,
-   "stop_pct": 8.2,
-   "t1": 462.11,
-   "t2": 465.0,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 834106097664,
-    "forwardPE": 26.114573,
-    "revenueGrowth": 0.132,
-    "profitMargins": 0.51203996,
-    "debtToEquity": 63.568,
-    "targetMedianPrice": 465.0,
-    "recommendationMean": 1.47619,
-    "heldPercentInstitutions": 0.89851
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:31+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:43+00:00"
   },
   {
    "symbol": "DIS",
    "name": "The Walt Disney Company",
    "sector": "Communication",
-   "price": 136.27,
+   "price": 135.63,
    "setup": "breakout_watch",
-   "score": 71.8,
+   "score": 72.0,
    "factors": {
     "regime": 75,
     "business_quality": 55,
     "financial_strength": 75,
     "growth": 90,
     "moat": 70,
-    "valuation": 70,
+    "valuation": 75,
     "technical": 100.0,
     "catalyst": 65,
     "institutional": 85,
@@ -4655,49 +4828,49 @@
    "notes": [
     "Communication is a leading sector",
     "above 21/48/200 EMA",
-    "RS 3m +34.4% vs SPY",
+    "RS 3m +34.1% vs SPY",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: new high on light volume",
-    "Reward:risk 0.6 is below the 2.0 minimum at a 9.8% stop"
+    "Reward:risk 0.6 is below the 2.0 minimum at a 9.3% stop"
    ],
    "decision": "WATCHLIST",
    "reasons": [
     "reward:risk 0.58 < 2.0",
-    "score 71.8 in watchlist band"
+    "score 72.0 in watchlist band"
    ],
    "tech": {
     "symbol": "DIS",
-    "as_of": "2026-12-24",
-    "price": 136.27,
-    "ema21": 128.93,
-    "ema48": 122.85,
-    "ema200": 110.88,
-    "ema21_slope_5d": 2.48,
-    "atr14": 2.6,
-    "atr_pct": 1.91,
-    "ext_vs_21ema_pct": 5.69,
-    "pct_from_52w_high": -0.27,
+    "as_of": "2026-12-29",
+    "price": 135.63,
+    "ema21": 130.07,
+    "ema48": 123.86,
+    "ema200": 111.42,
+    "ema21_slope_5d": 3.01,
+    "atr14": 2.46,
+    "atr_pct": 1.81,
+    "ext_vs_21ema_pct": 4.28,
+    "pct_from_52w_high": -0.74,
     "hi52": 136.64,
     "low10": 123.59,
     "low20": 123.59,
-    "rs_1m_pct": 8.49,
-    "rs_3m_pct": 34.37,
-    "vol_ratio_last": 0.32,
+    "rs_1m_pct": 5.89,
+    "rs_3m_pct": 34.12,
+    "vol_ratio_last": 0.25,
     "up_days_high_vol_20": 9,
     "down_days_high_vol_20": 4,
-    "avg_dollar_volume": 1494859054.0,
+    "avg_dollar_volume": 1469611947.0,
     "above_all_emas": true,
     "setup": "breakout_watch",
     "post_earnings": null,
-    "stop": 122.94,
-    "stop_pct": 9.78,
-    "t1": 141.48,
-    "t2": 146.69,
-    "ret_1m_pct": 12.1,
-    "ret_3m_pct": 29.37,
+    "stop": 122.97,
+    "stop_pct": 9.34,
+    "t1": 140.56,
+    "t2": 145.48,
+    "ret_1m_pct": 7.43,
+    "ret_3m_pct": 29.67,
     "t2_source": "4xATR",
     "rr_t1": 0.39,
     "rr_t2": 0.78,
@@ -4713,31 +4886,138 @@
      "surprise_pct": 5.43
     },
     "inside_window": false,
-    "days_to_next": 26
+    "days_to_next": 24
    },
    "expected_rr": 0.58,
-   "stop": 122.94,
-   "stop_pct": 9.78,
-   "t1": 141.48,
-   "t2": 146.69,
+   "stop": 122.97,
+   "stop_pct": 9.34,
+   "t1": 140.56,
+   "t2": 145.48,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 232753217536,
-    "forwardPE": 15.848574,
+    "marketCap": 231668596736,
+    "forwardPE": 15.77472,
     "revenueGrowth": 0.155,
     "profitMargins": 0.09672,
     "debtToEquity": 40.34,
     "targetMedianPrice": 140.0,
     "recommendationMean": 1.57576,
-    "heldPercentInstitutions": 0.79543
+    "heldPercentInstitutions": 0.79541
    },
-   "evaluated_at_utc": "2026-12-25T19:11:27+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:41+00:00"
+  },
+  {
+   "symbol": "TRGP",
+   "name": "Targa Resources Corp.",
+   "sector": "Energy",
+   "price": 319.32,
+   "setup": "breakout_watch",
+   "score": 71.5,
+   "factors": {
+    "regime": 75,
+    "business_quality": 80,
+    "financial_strength": 50,
+    "growth": 90,
+    "moat": 62,
+    "valuation": 75,
+    "technical": 100.0,
+    "catalyst": 65,
+    "institutional": 85,
+    "liquidity": 85,
+    "reward_risk": 32.5
+   },
+   "penalties": [
+    [
+     "new high on light volume",
+     3
+    ]
+   ],
+   "notes": [
+    "Energy is a leading sector",
+    "above 21/48/200 EMA",
+    "RS 3m +21.2% vs SPY",
+    "within 3% of 52-week high",
+    "accumulation: more high-volume up days"
+   ],
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 0.5 is below the 2.0 minimum at a 10.4% stop"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "reward:risk 0.50 < 2.0",
+    "score 71.5 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "TRGP",
+    "as_of": "2026-12-29",
+    "price": 319.32,
+    "ema21": 304.88,
+    "ema48": 298.17,
+    "ema200": 271.44,
+    "ema21_slope_5d": 6.39,
+    "atr14": 7.48,
+    "atr_pct": 2.34,
+    "ext_vs_21ema_pct": 4.74,
+    "pct_from_52w_high": -0.21,
+    "hi52": 320.0,
+    "low10": 288.1,
+    "low20": 288.1,
+    "rs_1m_pct": 12.19,
+    "rs_3m_pct": 21.24,
+    "vol_ratio_last": 0.3,
+    "up_days_high_vol_20": 6,
+    "down_days_high_vol_20": 2,
+    "avg_dollar_volume": 431844164.0,
+    "above_all_emas": true,
+    "setup": "breakout_watch",
+    "post_earnings": null,
+    "stop": 286.23,
+    "stop_pct": 10.36,
+    "t1": 334.28,
+    "t2": 337.5,
+    "ret_1m_pct": 13.82,
+    "ret_3m_pct": 17.22,
+    "t2_source": "analyst_median_target",
+    "rr_t1": 0.45,
+    "rr_t2": 0.55,
+    "expected_rr": 0.5,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-02-18",
+    "last": "2026-11-05",
+    "surprise": {
+     "eps_estimate": 2.86,
+     "eps_actual": 2.96,
+     "surprise_pct": 3.6
+    },
+    "inside_window": false,
+    "days_to_next": 37
+   },
+   "expected_rr": 0.5,
+   "stop": 286.23,
+   "stop_pct": 10.36,
+   "t1": 334.28,
+   "t2": 337.5,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 68481703936,
+    "forwardPE": 25.87059,
+    "revenueGrowth": 0.349,
+    "profitMargins": 0.13455,
+    "debtToEquity": 501.048,
+    "targetMedianPrice": 337.5,
+    "recommendationMean": 1.26316,
+    "heldPercentInstitutions": 0.97782
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:43+00:00"
   },
   {
    "symbol": "ANET",
    "name": "Arista Networks, Inc.",
    "sector": "Technology",
-   "price": 234.54,
+   "price": 234.02,
    "setup": "extended",
    "score": 71.1,
    "factors": {
@@ -4762,14 +5042,14 @@
    "notes": [
     "Technology is a leading sector",
     "above 21/48/200 EMA",
-    "RS 3m +17.9% vs SPY",
-    "extended 13.4% above 21 EMA",
+    "RS 3m +19.3% vs SPY",
+    "extended 10.6% above 21 EMA",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Reward:risk 0.6 is below the 2.0 minimum at a 22.4% stop",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 20.9% stop",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "WATCHLIST",
@@ -4780,34 +5060,34 @@
    ],
    "tech": {
     "symbol": "ANET",
-    "as_of": "2026-12-24",
-    "price": 234.54,
-    "ema21": 206.9,
-    "ema48": 197.4,
-    "ema200": 178.33,
-    "ema21_slope_5d": 14.26,
-    "atr14": 10.1,
-    "atr_pct": 4.31,
-    "ext_vs_21ema_pct": 13.36,
-    "pct_from_52w_high": -0.72,
-    "hi52": 236.23,
-    "low10": 184.59,
-    "low20": 166.86,
-    "rs_1m_pct": 34.67,
-    "rs_3m_pct": 17.94,
-    "vol_ratio_last": 0.43,
-    "up_days_high_vol_20": 8,
+    "as_of": "2026-12-29",
+    "price": 234.02,
+    "ema21": 211.66,
+    "ema48": 200.36,
+    "ema200": 179.63,
+    "ema21_slope_5d": 12.79,
+    "atr14": 9.38,
+    "atr_pct": 4.01,
+    "ext_vs_21ema_pct": 10.57,
+    "pct_from_52w_high": -1.45,
+    "hi52": 237.46,
+    "low10": 187.54,
+    "low20": 184.59,
+    "rs_1m_pct": 32.02,
+    "rs_3m_pct": 19.32,
+    "vol_ratio_last": 0.39,
+    "up_days_high_vol_20": 9,
     "down_days_high_vol_20": 0,
-    "avg_dollar_volume": 1924282906.0,
+    "avg_dollar_volume": 1885804292.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 182.07,
-    "stop_pct": 22.37,
-    "t1": 254.73,
-    "t2": 274.93,
-    "ret_1m_pct": 39.14,
-    "ret_3m_pct": 13.55,
+    "stop": 185.2,
+    "stop_pct": 20.86,
+    "t1": 252.78,
+    "t2": 271.53,
+    "ret_1m_pct": 33.94,
+    "ret_3m_pct": 15.36,
     "t2_source": "4xATR",
     "rr_t1": 0.38,
     "rr_t2": 0.77,
@@ -4823,33 +5103,140 @@
      "surprise_pct": 10.99
     },
     "inside_window": false,
-    "days_to_next": 32
+    "days_to_next": 30
    },
    "expected_rr": 0.57,
-   "stop": 182.07,
-   "stop_pct": 22.37,
-   "t1": 254.73,
-   "t2": 274.93,
+   "stop": 185.2,
+   "stop_pct": 20.86,
+   "t1": 252.78,
+   "t2": 271.53,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 296318369792,
-    "forwardPE": 38.66641,
+    "marketCap": 295863549952,
+    "forwardPE": 38.60706,
     "revenueGrowth": 0.585,
     "profitMargins": 0.39966,
     "debtToEquity": null,
     "targetMedianPrice": 245.0,
     "recommendationMean": 1.3,
-    "heldPercentInstitutions": 0.73153
+    "heldPercentInstitutions": 0.73149
    },
-   "evaluated_at_utc": "2026-12-25T19:11:26+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:39+00:00"
+  },
+  {
+   "symbol": "KMI",
+   "name": "Kinder Morgan, Inc.",
+   "sector": "Energy",
+   "price": 34.08,
+   "setup": "breakout_watch",
+   "score": 70.4,
+   "factors": {
+    "regime": 75,
+    "business_quality": 70,
+    "financial_strength": 60,
+    "growth": 80,
+    "moat": 72,
+    "valuation": 80,
+    "technical": 100.0,
+    "catalyst": 60,
+    "institutional": 75,
+    "liquidity": 85,
+    "reward_risk": 38.5
+   },
+   "penalties": [
+    [
+     "new high on light volume",
+     3
+    ]
+   ],
+   "notes": [
+    "Energy is a leading sector",
+    "above 21/48/200 EMA",
+    "RS 3m +16.8% vs SPY",
+    "within 3% of 52-week high",
+    "accumulation: more high-volume up days"
+   ],
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 10.6% stop"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "reward:risk 0.74 < 2.0",
+    "score 70.4 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "KMI",
+    "as_of": "2026-12-29",
+    "price": 34.08,
+    "ema21": 32.7,
+    "ema48": 32.32,
+    "ema200": 31.34,
+    "ema21_slope_5d": 0.66,
+    "atr14": 0.7,
+    "atr_pct": 2.04,
+    "ext_vs_21ema_pct": 4.21,
+    "pct_from_52w_high": -1.06,
+    "hi52": 34.44,
+    "low10": 30.65,
+    "low20": 30.65,
+    "rs_1m_pct": 4.75,
+    "rs_3m_pct": 16.79,
+    "vol_ratio_last": 0.34,
+    "up_days_high_vol_20": 3,
+    "down_days_high_vol_20": 1,
+    "avg_dollar_volume": 469146600.0,
+    "above_all_emas": true,
+    "setup": "breakout_watch",
+    "post_earnings": null,
+    "stop": 30.48,
+    "stop_pct": 10.56,
+    "t1": 35.47,
+    "t2": 38.0,
+    "ret_1m_pct": 6.27,
+    "ret_3m_pct": 12.91,
+    "t2_source": "analyst_median_target",
+    "rr_t1": 0.39,
+    "rr_t2": 1.09,
+    "expected_rr": 0.74,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-01-27",
+    "last": "2026-10-21",
+    "surprise": {
+     "eps_estimate": 0.33,
+     "eps_actual": 0.35,
+     "surprise_pct": 6.95
+    },
+    "inside_window": false,
+    "days_to_next": 21
+   },
+   "expected_rr": 0.74,
+   "stop": 30.48,
+   "stop_pct": 10.56,
+   "t1": 35.47,
+   "t2": 38.0,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 75931672576,
+    "forwardPE": 22.620935,
+    "revenueGrowth": 0.093,
+    "profitMargins": 0.19641,
+    "debtToEquity": 101.736,
+    "targetMedianPrice": 38.0,
+    "recommendationMean": 2.04,
+    "heldPercentInstitutions": 0.71136004
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:45+00:00"
   },
   {
    "symbol": "FTNT",
    "name": "Fortinet, Inc.",
    "sector": "Technology",
-   "price": 202.14,
+   "price": 207.48,
    "setup": "extended",
-   "score": 70.5,
+   "score": 70.2,
    "factors": {
     "regime": 75,
     "business_quality": 90,
@@ -4861,7 +5248,7 @@
     "catalyst": 55,
     "institutional": 75,
     "liquidity": 95,
-    "reward_risk": 38.75
+    "reward_risk": 34.0
    },
    "penalties": [
     [
@@ -4873,56 +5260,56 @@
     "Technology is a leading sector",
     "analyst median target is below price",
     "above 21/48/200 EMA",
-    "RS 3m +21.0% vs SPY",
-    "extended 15.4% above 21 EMA",
+    "RS 3m +22.0% vs SPY",
+    "extended 15.1% above 21 EMA",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Reward:risk 0.8 is below the 2.0 minimum at a 19.3% stop",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 21.2% stop",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "WATCHLIST",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.75 < 2.0",
-    "score 70.5 in watchlist band"
+    "reward:risk 0.56 < 2.0",
+    "score 70.2 in watchlist band"
    ],
    "tech": {
     "symbol": "FTNT",
-    "as_of": "2026-12-24",
-    "price": 202.14,
-    "ema21": 175.1,
-    "ema48": 164.58,
-    "ema200": 143.76,
-    "ema21_slope_5d": 13.49,
-    "atr14": 9.77,
-    "atr_pct": 4.83,
-    "ext_vs_21ema_pct": 15.44,
-    "pct_from_52w_high": -1.15,
-    "hi52": 204.5,
+    "as_of": "2026-12-29",
+    "price": 207.48,
+    "ema21": 180.33,
+    "ema48": 167.83,
+    "ema200": 144.92,
+    "ema21_slope_5d": 13.34,
+    "atr14": 8.2,
+    "atr_pct": 3.95,
+    "ext_vs_21ema_pct": 15.05,
+    "pct_from_52w_high": -1.05,
+    "hi52": 209.69,
     "low10": 165.5,
-    "low20": 132.65,
-    "rs_1m_pct": 47.66,
-    "rs_3m_pct": 21.04,
-    "vol_ratio_last": 0.36,
-    "up_days_high_vol_20": 7,
-    "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 1251625002.0,
+    "low20": 141.96,
+    "rs_1m_pct": 46.63,
+    "rs_3m_pct": 21.96,
+    "vol_ratio_last": 0.46,
+    "up_days_high_vol_20": 6,
+    "down_days_high_vol_20": 2,
+    "avg_dollar_volume": 1273384406.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 163.06,
-    "stop_pct": 19.33,
-    "t1": 221.69,
-    "t2": 241.23,
-    "ret_1m_pct": 52.56,
-    "ret_3m_pct": 16.53,
+    "stop": 163.45,
+    "stop_pct": 21.22,
+    "t1": 223.88,
+    "t2": 240.29,
+    "ret_1m_pct": 48.75,
+    "ret_3m_pct": 17.91,
     "t2_source": "4xATR",
-    "rr_t1": 0.5,
-    "rr_t2": 1.0,
-    "expected_rr": 0.75,
+    "rr_t1": 0.37,
+    "rr_t2": 0.75,
+    "expected_rr": 0.56,
     "data_quality": "ok"
    },
    "earnings": {
@@ -4934,141 +5321,33 @@
      "surprise_pct": 6.0
     },
     "inside_window": false,
-    "days_to_next": 29
+    "days_to_next": 27
    },
-   "expected_rr": 0.75,
-   "stop": 163.06,
-   "stop_pct": 19.33,
-   "t1": 221.69,
-   "t2": 241.23,
+   "expected_rr": 0.56,
+   "stop": 163.45,
+   "stop_pct": 21.22,
+   "t1": 223.88,
+   "t2": 240.29,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 148514226176,
-    "forwardPE": 51.786156,
+    "marketCap": 152477990912,
+    "forwardPE": 53.194733,
     "revenueGrowth": 0.205,
     "profitMargins": 0.28959998,
     "debtToEquity": 24.947,
     "targetMedianPrice": 145.0,
     "recommendationMean": 2.88636,
-    "heldPercentInstitutions": 0.71999
+    "heldPercentInstitutions": 0.71992
    },
-   "evaluated_at_utc": "2026-12-25T19:11:25+00:00"
-  },
-  {
-   "symbol": "META",
-   "name": "Meta Platforms, Inc.",
-   "sector": "Communication",
-   "price": 736.89,
-   "setup": "extended",
-   "score": 69.9,
-   "factors": {
-    "regime": 75,
-    "business_quality": 90,
-    "financial_strength": 85,
-    "growth": 90,
-    "moat": 80,
-    "valuation": 70,
-    "technical": 70.0,
-    "catalyst": 55,
-    "institutional": 85,
-    "liquidity": 95,
-    "reward_risk": 42.75
-   },
-   "penalties": [
-    [
-     "extended above 21 EMA",
-     5
-    ]
-   ],
-   "notes": [
-    "Communication is a leading sector",
-    "above 21/48/200 EMA",
-    "extended 8.3% above 21 EMA",
-    "accumulation: more high-volume up days"
-   ],
-   "bear_case": [
-    "Penalty: extended above 21 EMA",
-    "Reward:risk 0.9 is below the 2.0 minimum at a 11.6% stop",
-    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "no actionable setup (extended)",
-    "reward:risk 0.91 < 2.0",
-    "score 69.9 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "META",
-    "as_of": "2026-12-24",
-    "price": 736.89,
-    "ema21": 680.17,
-    "ema48": 662.11,
-    "ema200": 643.4,
-    "ema21_slope_5d": 29.13,
-    "atr14": 24.1,
-    "atr_pct": 3.27,
-    "ext_vs_21ema_pct": 8.34,
-    "pct_from_52w_high": -5.43,
-    "hi52": 779.22,
-    "low10": 657.19,
-    "low20": 620.33,
-    "rs_1m_pct": 21.01,
-    "rs_3m_pct": 1.9,
-    "vol_ratio_last": 0.29,
-    "up_days_high_vol_20": 3,
-    "down_days_high_vol_20": 0,
-    "avg_dollar_volume": 13727329544.0,
-    "above_all_emas": true,
-    "setup": "extended",
-    "post_earnings": null,
-    "stop": 651.17,
-    "stop_pct": 11.63,
-    "t1": 779.22,
-    "t2": 850.0,
-    "ret_1m_pct": 25.03,
-    "ret_3m_pct": -1.89,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.49,
-    "rr_t2": 1.32,
-    "expected_rr": 0.91,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-01-27",
-    "last": "2026-10-21",
-    "surprise": {
-     "eps_estimate": 5.42,
-     "eps_actual": 3.83,
-     "surprise_pct": -29.33
-    },
-    "inside_window": false,
-    "days_to_next": 23
-   },
-   "expected_rr": 0.91,
-   "stop": 651.17,
-   "stop_pct": 11.63,
-   "t1": 779.22,
-   "t2": 850.0,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 1883668611072,
-    "forwardPE": 20.72362,
-    "revenueGrowth": 0.261,
-    "profitMargins": 0.31145,
-    "debtToEquity": 42.161,
-    "targetMedianPrice": 850.0,
-    "recommendationMean": 1.39683,
-    "heldPercentInstitutions": 0.78791
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:29+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:39+00:00"
   },
   {
    "symbol": "CSCO",
    "name": "Cisco Systems, Inc.",
    "sector": "Technology",
-   "price": 133.23,
+   "price": 135.21,
    "setup": "extended",
-   "score": 69.6,
+   "score": 69.4,
    "factors": {
     "regime": 75,
     "business_quality": 90,
@@ -5080,7 +5359,7 @@
     "catalyst": 65,
     "institutional": 85,
     "liquidity": 95,
-    "reward_risk": 39.0
+    "reward_risk": 36.25
    },
    "penalties": [
     [
@@ -5092,57 +5371,57 @@
     "Technology is a leading sector",
     "analyst median target is below price",
     "above 21/48/200 EMA",
-    "RS 3m +30.2% vs SPY",
-    "extended 12.0% above 21 EMA",
+    "RS 3m +31.3% vs SPY",
+    "extended 11.3% above 21 EMA",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Reward:risk 0.8 is below the 2.0 minimum at a 14.9% stop",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 15.0% stop",
     "Valuation offers little cushion if growth disappoints",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "WATCHLIST",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.76 < 2.0",
-    "score 69.6 in watchlist band"
+    "reward:risk 0.65 < 2.0",
+    "score 69.4 in watchlist band"
    ],
    "tech": {
     "symbol": "CSCO",
-    "as_of": "2026-12-24",
-    "price": 133.23,
-    "ema21": 118.94,
-    "ema48": 112.38,
-    "ema200": 104.57,
-    "ema21_slope_5d": 7.7,
-    "atr14": 5.02,
-    "atr_pct": 3.77,
-    "ext_vs_21ema_pct": 12.01,
-    "pct_from_52w_high": -0.55,
-    "hi52": 133.97,
-    "low10": 114.66,
-    "low20": 95.3,
-    "rs_1m_pct": 37.19,
-    "rs_3m_pct": 30.19,
-    "vol_ratio_last": 0.37,
-    "up_days_high_vol_20": 12,
+    "as_of": "2026-12-29",
+    "price": 135.21,
+    "ema21": 121.52,
+    "ema48": 114.09,
+    "ema200": 105.12,
+    "ema21_slope_5d": 6.81,
+    "atr14": 4.37,
+    "atr_pct": 3.24,
+    "ext_vs_21ema_pct": 11.26,
+    "pct_from_52w_high": -0.05,
+    "hi52": 135.27,
+    "low10": 115.98,
+    "low20": 98.75,
+    "rs_1m_pct": 37.34,
+    "rs_3m_pct": 31.27,
+    "vol_ratio_last": 0.4,
+    "up_days_high_vol_20": 11,
     "down_days_high_vol_20": 3,
-    "avg_dollar_volume": 3333575701.0,
+    "avg_dollar_volume": 3372851775.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 113.4,
-    "stop_pct": 14.88,
-    "t1": 143.27,
-    "t2": 153.32,
-    "ret_1m_pct": 41.75,
-    "ret_3m_pct": 25.35,
+    "stop": 114.89,
+    "stop_pct": 15.03,
+    "t1": 143.96,
+    "t2": 152.7,
+    "ret_1m_pct": 39.33,
+    "ret_3m_pct": 26.92,
     "t2_source": "4xATR",
-    "rr_t1": 0.51,
-    "rr_t2": 1.01,
-    "expected_rr": 0.76,
+    "rr_t1": 0.43,
+    "rr_t2": 0.86,
+    "expected_rr": 0.65,
     "data_quality": "ok"
    },
    "earnings": {
@@ -5154,251 +5433,33 @@
      "surprise_pct": 5.68
     },
     "inside_window": false,
-    "days_to_next": 33
+    "days_to_next": 31
    },
-   "expected_rr": 0.76,
-   "stop": 113.4,
-   "stop_pct": 14.88,
-   "t1": 143.27,
-   "t2": 153.32,
+   "expected_rr": 0.65,
+   "stop": 114.89,
+   "stop_pct": 15.03,
+   "t1": 143.96,
+   "t2": 152.7,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 525252362240,
-    "forwardPE": 22.023853,
+    "marketCap": 533097414656,
+    "forwardPE": 22.352798,
     "revenueGrowth": 0.244,
     "profitMargins": 0.22341,
     "debtToEquity": 60.965,
     "targetMedianPrice": 130.0,
     "recommendationMean": 1.82143,
-    "heldPercentInstitutions": 0.82658
+    "heldPercentInstitutions": 0.82649004
    },
-   "evaluated_at_utc": "2026-12-25T19:11:25+00:00"
-  },
-  {
-   "symbol": "AMT",
-   "name": "American Tower Corporation",
-   "sector": "Real Estate",
-   "price": 204.29,
-   "setup": "new_52w_high",
-   "score": 66.7,
-   "factors": {
-    "regime": 65,
-    "business_quality": 90,
-    "financial_strength": 50,
-    "growth": 40,
-    "moat": 72,
-    "valuation": 50,
-    "technical": 100.0,
-    "catalyst": 65,
-    "institutional": 85,
-    "liquidity": 95,
-    "reward_risk": 35.5
-   },
-   "penalties": [
-    [
-     "new high on light volume",
-     3
-    ]
-   ],
-   "notes": [
-    "above 21/48/200 EMA",
-    "RS 3m +26.9% vs SPY",
-    "within 3% of 52-week high",
-    "accumulation: more high-volume up days"
-   ],
-   "bear_case": [
-    "Penalty: new high on light volume",
-    "Reward:risk 0.6 is below the 2.0 minimum at a 8.8% stop"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "reward:risk 0.62 < 2.0",
-    "score 66.7 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "AMT",
-    "as_of": "2026-12-24",
-    "price": 204.29,
-    "ema21": 193.22,
-    "ema48": 188.05,
-    "ema200": 178.68,
-    "ema21_slope_5d": 4.73,
-    "atr14": 3.58,
-    "atr_pct": 1.75,
-    "ext_vs_21ema_pct": 5.73,
-    "pct_from_52w_high": 0.0,
-    "hi52": 204.29,
-    "low10": 187.13,
-    "low20": 180.01,
-    "rs_1m_pct": 8.15,
-    "rs_3m_pct": 26.89,
-    "vol_ratio_last": 0.21,
-    "up_days_high_vol_20": 8,
-    "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 605286735.0,
-    "above_all_emas": true,
-    "setup": "new_52w_high",
-    "post_earnings": null,
-    "stop": 186.23,
-    "stop_pct": 8.84,
-    "t1": 211.46,
-    "t2": 219.5,
-    "ret_1m_pct": 11.74,
-    "ret_3m_pct": 22.17,
-    "t2_source": "analyst_median_target",
-    "rr_t1": 0.4,
-    "rr_t2": 0.84,
-    "expected_rr": 0.62,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-02-23",
-    "last": "2026-10-27",
-    "surprise": {
-     "eps_estimate": 1.63,
-     "eps_actual": 1.64,
-     "surprise_pct": 0.47
-    },
-    "inside_window": false,
-    "days_to_next": 42
-   },
-   "expected_rr": 0.62,
-   "stop": 186.23,
-   "stop_pct": 8.84,
-   "t1": 211.46,
-   "t2": 219.5,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 94742249472,
-    "forwardPE": 29.198341,
-    "revenueGrowth": 0.025,
-    "profitMargins": 0.30097,
-    "debtToEquity": 463.814,
-    "targetMedianPrice": 219.5,
-    "recommendationMean": 1.5,
-    "heldPercentInstitutions": 0.98014
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:31+00:00"
-  },
-  {
-   "symbol": "PANW",
-   "name": "Palo Alto Networks, Inc.",
-   "sector": "Technology",
-   "price": 500.95,
-   "setup": "extended",
-   "score": 65.8,
-   "factors": {
-    "regime": 75,
-    "business_quality": 55,
-    "financial_strength": 75,
-    "growth": 90,
-    "moat": 70,
-    "valuation": 35,
-    "technical": 85.0,
-    "catalyst": 65,
-    "institutional": 85,
-    "liquidity": 95,
-    "reward_risk": 39.25
-   },
-   "penalties": [
-    [
-     "extended above 21 EMA",
-     5
-    ]
-   ],
-   "notes": [
-    "Technology is a leading sector",
-    "analyst median target is below price",
-    "above 21/48/200 EMA",
-    "RS 3m +38.9% vs SPY",
-    "extended 11.7% above 21 EMA",
-    "within 3% of 52-week high",
-    "accumulation: more high-volume up days"
-   ],
-   "bear_case": [
-    "Penalty: extended above 21 EMA",
-    "Reward:risk 0.8 is below the 2.0 minimum at a 17.2% stop",
-    "Valuation offers little cushion if growth disappoints",
-    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
-   ],
-   "decision": "WATCHLIST",
-   "reasons": [
-    "no actionable setup (extended)",
-    "reward:risk 0.77 < 2.0",
-    "score 65.8 in watchlist band"
-   ],
-   "tech": {
-    "symbol": "PANW",
-    "as_of": "2026-12-24",
-    "price": 500.95,
-    "ema21": 448.39,
-    "ema48": 412.58,
-    "ema200": 331.61,
-    "ema21_slope_5d": 28.34,
-    "atr14": 22.12,
-    "atr_pct": 4.42,
-    "ext_vs_21ema_pct": 11.72,
-    "pct_from_52w_high": -1.18,
-    "hi52": 506.91,
-    "low10": 420.49,
-    "low20": 338.57,
-    "rs_1m_pct": 37.36,
-    "rs_3m_pct": 38.85,
-    "vol_ratio_last": 0.37,
-    "up_days_high_vol_20": 6,
-    "down_days_high_vol_20": 2,
-    "avg_dollar_volume": 3900828614.0,
-    "above_all_emas": true,
-    "setup": "extended",
-    "post_earnings": null,
-    "stop": 414.96,
-    "stop_pct": 17.17,
-    "t1": 545.18,
-    "t2": 589.42,
-    "ret_1m_pct": 41.92,
-    "ret_3m_pct": 33.68,
-    "t2_source": "4xATR",
-    "rr_t1": 0.51,
-    "rr_t2": 1.03,
-    "expected_rr": 0.77,
-    "data_quality": "ok"
-   },
-   "earnings": {
-    "next": "2027-02-16",
-    "last": "2026-11-18",
-    "surprise": {
-     "eps_estimate": 0.97,
-     "eps_actual": 1.05,
-     "surprise_pct": 8.21
-    },
-    "inside_window": false,
-    "days_to_next": 37
-   },
-   "expected_rr": 0.77,
-   "stop": 414.96,
-   "stop_pct": 17.17,
-   "t1": 545.18,
-   "t2": 589.42,
-   "data_quality": "ok",
-   "fund": {
-    "marketCap": 411279949824,
-    "forwardPE": 101.649284,
-    "revenueGrowth": 0.392,
-    "profitMargins": 0.03654,
-    "debtToEquity": 9.461,
-    "targetMedianPrice": 434.0,
-    "recommendationMean": 1.64912,
-    "heldPercentInstitutions": 0.84353995
-   },
-   "evaluated_at_utc": "2026-12-25T19:11:25+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:38+00:00"
   },
   {
    "symbol": "SHOP",
    "name": "Shopify Inc.",
    "sector": "Technology",
-   "price": 179.99,
+   "price": 176.42,
    "setup": "extended",
-   "score": 65.7,
+   "score": 68.6,
    "factors": {
     "regime": 75,
     "business_quality": 70,
@@ -5406,77 +5467,71 @@
     "growth": 90,
     "moat": 80,
     "valuation": 45,
-    "technical": 85.0,
+    "technical": 80.0,
     "catalyst": 65,
     "institutional": 75,
     "liquidity": 95,
-    "reward_risk": 34.25
+    "reward_risk": 43.5
    },
    "penalties": [
     [
      "extended above 21 EMA",
      5
-    ],
-    [
-     "high volatility (ATR > 5% of price)",
-     3
     ]
    ],
    "notes": [
     "Technology is a leading sector",
     "above 21/48/200 EMA",
-    "RS 3m +31.4% vs SPY",
-    "extended 11.5% above 21 EMA",
-    "within 3% of 52-week high",
+    "RS 3m +23.1% vs SPY",
+    "extended 7.6% above 21 EMA",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Penalty: high volatility (ATR > 5% of price)",
-    "Reward:risk 0.6 is below the 2.0 minimum at a 19.9% stop",
+    "Reward:risk 0.9 is below the 2.0 minimum at a 12.9% stop",
     "Valuation offers little cushion if growth disappoints",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "WATCHLIST",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.57 < 2.0",
-    "score 65.7 in watchlist band"
+    "reward:risk 0.94 < 2.0",
+    "score 68.6 in watchlist band"
    ],
    "tech": {
     "symbol": "SHOP",
-    "as_of": "2026-12-24",
-    "price": 179.99,
-    "ema21": 161.4,
-    "ema48": 155.17,
-    "ema200": 144.82,
-    "ema21_slope_5d": 8.54,
-    "atr14": 9.11,
-    "atr_pct": 5.06,
-    "ext_vs_21ema_pct": 11.52,
-    "pct_from_52w_high": -2.44,
+    "as_of": "2026-12-29",
+    "price": 176.42,
+    "ema21": 163.9,
+    "ema48": 156.81,
+    "ema200": 145.2,
+    "ema21_slope_5d": 8.08,
+    "atr14": 8.57,
+    "atr_pct": 4.86,
+    "ext_vs_21ema_pct": 7.64,
+    "pct_from_52w_high": -4.38,
     "hi52": 184.5,
-    "low10": 146.55,
-    "low20": 131.85,
-    "rs_1m_pct": 31.67,
-    "rs_3m_pct": 31.42,
-    "vol_ratio_last": 0.49,
+    "low10": 155.88,
+    "low20": 134.84,
+    "rs_1m_pct": 22.66,
+    "rs_3m_pct": 23.07,
+    "vol_ratio_last": 0.27,
     "up_days_high_vol_20": 6,
-    "down_days_high_vol_20": 4,
-    "avg_dollar_volume": 2167106665.0,
+    "down_days_high_vol_20": 3,
+    "avg_dollar_volume": 2103694864.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 144.27,
-    "stop_pct": 19.85,
+    "stop": 153.74,
+    "stop_pct": 12.86,
     "t1": 184.5,
-    "t2": 216.42,
-    "ret_1m_pct": 36.04,
-    "ret_3m_pct": 26.53,
+    "t2": 210.69,
+    "ret_1m_pct": 24.43,
+    "ret_3m_pct": 18.99,
     "t2_source": "4xATR",
-    "rr_t1": 0.13,
-    "rr_t2": 1.02,
-    "expected_rr": 0.57,
+    "rr_t1": 0.36,
+    "rr_t2": 1.51,
+    "expected_rr": 0.94,
     "data_quality": "ok"
    },
    "earnings": {
@@ -5488,33 +5543,33 @@
      "surprise_pct": 6.57
     },
     "inside_window": false,
-    "days_to_next": 33
+    "days_to_next": 31
    },
-   "expected_rr": 0.57,
-   "stop": 144.27,
-   "stop_pct": 19.85,
+   "expected_rr": 0.94,
+   "stop": 153.74,
+   "stop_pct": 12.86,
    "t1": 184.5,
-   "t2": 216.42,
+   "t2": 210.69,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 231561101312,
-    "forwardPE": 72.9925,
+    "marketCap": 226961768448,
+    "forwardPE": 71.5427,
     "revenueGrowth": 0.316,
     "profitMargins": 0.15007,
     "debtToEquity": 1.475,
     "targetMedianPrice": 180.0,
     "recommendationMean": 1.71429,
-    "heldPercentInstitutions": 0.74514997
+    "heldPercentInstitutions": 0.74504
    },
-   "evaluated_at_utc": "2026-12-25T19:11:26+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:41+00:00"
   },
   {
    "symbol": "OKTA",
    "name": "Okta, Inc.",
    "sector": "Technology",
-   "price": 230.47,
+   "price": 242.79,
    "setup": "extended",
-   "score": 64.0,
+   "score": 67.5,
    "factors": {
     "regime": 75,
     "business_quality": 65,
@@ -5522,20 +5577,16 @@
     "growth": 80,
     "moat": 62,
     "valuation": 60,
-    "technical": 80.0,
+    "technical": 85.0,
     "catalyst": 65,
     "institutional": 85,
     "liquidity": 95,
-    "reward_risk": 40.0
+    "reward_risk": 36.0
    },
    "penalties": [
     [
      "extended above 21 EMA",
      5
-    ],
-    [
-     "high volatility (ATR > 5% of price)",
-     3
     ]
    ],
    "notes": [
@@ -5543,55 +5594,55 @@
     "analyst median target is below price",
     "above 21/48/200 EMA",
     "RS 3m +22.6% vs SPY",
-    "extended 7.8% above 21 EMA",
+    "extended 11.4% above 21 EMA",
+    "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Penalty: high volatility (ATR > 5% of price)",
-    "Reward:risk 0.8 is below the 2.0 minimum at a 18.4% stop",
+    "Reward:risk 0.6 is below the 2.0 minimum at a 21.2% stop",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
-   "decision": "REJECT",
+   "decision": "WATCHLIST",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.80 < 2.0",
-    "score 64.0 below 65"
+    "reward:risk 0.64 < 2.0",
+    "score 67.5 in watchlist band"
    ],
    "tech": {
     "symbol": "OKTA",
-    "as_of": "2026-12-24",
-    "price": 230.47,
-    "ema21": 213.85,
-    "ema48": 205.24,
-    "ema200": 161.35,
-    "ema21_slope_5d": 8.34,
-    "atr14": 13.22,
-    "atr_pct": 5.74,
-    "ext_vs_21ema_pct": 7.77,
-    "pct_from_52w_high": -5.93,
+    "as_of": "2026-12-29",
+    "price": 242.79,
+    "ema21": 217.89,
+    "ema48": 207.78,
+    "ema200": 162.8,
+    "ema21_slope_5d": 9.16,
+    "atr14": 10.99,
+    "atr_pct": 4.53,
+    "ext_vs_21ema_pct": 11.43,
+    "pct_from_52w_high": -0.9,
     "hi52": 244.99,
-    "low10": 191.36,
+    "low10": 194.02,
     "low20": 190.0,
-    "rs_1m_pct": 12.59,
-    "rs_3m_pct": 22.64,
-    "vol_ratio_last": 0.23,
-    "up_days_high_vol_20": 5,
-    "down_days_high_vol_20": 2,
-    "avg_dollar_volume": 1001064888.0,
+    "rs_1m_pct": 15.36,
+    "rs_3m_pct": 22.57,
+    "vol_ratio_last": 0.49,
+    "up_days_high_vol_20": 4,
+    "down_days_high_vol_20": 3,
+    "avg_dollar_volume": 1025337103.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 188.06,
-    "stop_pct": 18.4,
-    "t1": 244.99,
-    "t2": 283.37,
-    "ret_1m_pct": 16.33,
-    "ret_3m_pct": 18.07,
+    "stop": 191.27,
+    "stop_pct": 21.22,
+    "t1": 264.77,
+    "t2": 286.74,
+    "ret_1m_pct": 17.03,
+    "ret_3m_pct": 18.5,
     "t2_source": "4xATR",
-    "rr_t1": 0.34,
-    "rr_t2": 1.25,
-    "expected_rr": 0.8,
+    "rr_t1": 0.43,
+    "rr_t2": 0.85,
+    "expected_rr": 0.64,
     "data_quality": "ok"
    },
    "earnings": {
@@ -5603,45 +5654,151 @@
      "surprise_pct": 11.25
     },
     "inside_window": false,
-    "days_to_next": 48
+    "days_to_next": 46
    },
-   "expected_rr": 0.8,
-   "stop": 188.06,
-   "stop_pct": 18.4,
-   "t1": 244.99,
-   "t2": 283.37,
+   "expected_rr": 0.64,
+   "stop": 191.27,
+   "stop_pct": 21.22,
+   "t1": 264.77,
+   "t2": 286.74,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 40324124672,
-    "forwardPE": 52.603107,
+    "marketCap": 42490187776,
+    "forwardPE": 54.51766,
     "revenueGrowth": 0.124,
     "profitMargins": 0.11817,
     "debtToEquity": 0.721,
     "targetMedianPrice": 230.0,
     "recommendationMean": 1.62791,
-    "heldPercentInstitutions": 0.96732
+    "heldPercentInstitutions": 0.96787
    },
-   "evaluated_at_utc": "2026-12-25T19:11:28+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:42+00:00"
   },
   {
-   "symbol": "ZS",
-   "name": "Zscaler, Inc.",
+   "symbol": "AMT",
+   "name": "American Tower Corporation",
+   "sector": "Real Estate",
+   "price": 201.45,
+   "setup": "breakout_watch",
+   "score": 67.4,
+   "factors": {
+    "regime": 65,
+    "business_quality": 90,
+    "financial_strength": 50,
+    "growth": 40,
+    "moat": 72,
+    "valuation": 50,
+    "technical": 100.0,
+    "catalyst": 65,
+    "institutional": 85,
+    "liquidity": 95,
+    "reward_risk": 45.0
+   },
+   "penalties": [
+    [
+     "new high on light volume",
+     3
+    ]
+   ],
+   "notes": [
+    "above 21/48/200 EMA",
+    "RS 3m +25.9% vs SPY",
+    "within 3% of 52-week high",
+    "accumulation: more high-volume up days"
+   ],
+   "bear_case": [
+    "Penalty: new high on light volume",
+    "Reward:risk 1.0 is below the 2.0 minimum at a 6.1% stop"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "reward:risk 1.00 < 2.0",
+    "score 67.4 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "AMT",
+    "as_of": "2026-12-29",
+    "price": 201.45,
+    "ema21": 194.88,
+    "ema48": 189.23,
+    "ema200": 179.25,
+    "ema21_slope_5d": 4.63,
+    "atr14": 3.34,
+    "atr_pct": 1.66,
+    "ext_vs_21ema_pct": 3.37,
+    "pct_from_52w_high": -1.92,
+    "hi52": 205.38,
+    "low10": 189.93,
+    "low20": 180.01,
+    "rs_1m_pct": 7.37,
+    "rs_3m_pct": 25.85,
+    "vol_ratio_last": 0.32,
+    "up_days_high_vol_20": 8,
+    "down_days_high_vol_20": 0,
+    "avg_dollar_volume": 581514123.0,
+    "above_all_emas": true,
+    "setup": "breakout_watch",
+    "post_earnings": null,
+    "stop": 189.1,
+    "stop_pct": 6.13,
+    "t1": 208.12,
+    "t2": 219.5,
+    "ret_1m_pct": 8.93,
+    "ret_3m_pct": 21.67,
+    "t2_source": "analyst_median_target",
+    "rr_t1": 0.54,
+    "rr_t2": 1.46,
+    "expected_rr": 1.0,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-02-23",
+    "last": "2026-10-27",
+    "surprise": {
+     "eps_estimate": 1.63,
+     "eps_actual": 1.64,
+     "surprise_pct": 0.47
+    },
+    "inside_window": false,
+    "days_to_next": 40
+   },
+   "expected_rr": 1.0,
+   "stop": 189.1,
+   "stop_pct": 6.13,
+   "t1": 208.12,
+   "t2": 219.5,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 93420527616,
+    "forwardPE": 28.791004,
+    "revenueGrowth": 0.025,
+    "profitMargins": 0.30097,
+    "debtToEquity": 463.814,
+    "targetMedianPrice": 219.5,
+    "recommendationMean": 1.5,
+    "heldPercentInstitutions": 0.97975
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:48+00:00"
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks, Inc.",
    "sector": "Technology",
-   "price": 289.42,
+   "price": 508.29,
    "setup": "extended",
-   "score": 59.6,
+   "score": 65.6,
    "factors": {
     "regime": 75,
-    "business_quality": 35,
+    "business_quality": 55,
     "financial_strength": 75,
-    "growth": 75,
-    "moat": 62,
+    "growth": 90,
+    "moat": 70,
     "valuation": 35,
-    "technical": 80.0,
-    "catalyst": 60,
-    "institutional": 75,
+    "technical": 85.0,
+    "catalyst": 65,
+    "institutional": 85,
     "liquidity": 95,
-    "reward_risk": 41.5
+    "reward_risk": 36.25
    },
    "penalties": [
     [
@@ -5653,56 +5810,278 @@
     "Technology is a leading sector",
     "analyst median target is below price",
     "above 21/48/200 EMA",
-    "RS 3m +55.7% vs SPY",
-    "extended 8.7% above 21 EMA",
+    "RS 3m +35.4% vs SPY",
+    "extended 10.9% above 21 EMA",
+    "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
-    "Reward:risk 0.9 is below the 2.0 minimum at a 15.7% stop",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 18.2% stop",
+    "Valuation offers little cushion if growth disappoints",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ],
+   "decision": "WATCHLIST",
+   "reasons": [
+    "no actionable setup (extended)",
+    "reward:risk 0.65 < 2.0",
+    "score 65.6 in watchlist band"
+   ],
+   "tech": {
+    "symbol": "PANW",
+    "as_of": "2026-12-29",
+    "price": 508.29,
+    "ema21": 458.11,
+    "ema48": 419.92,
+    "ema200": 334.9,
+    "ema21_slope_5d": 25.83,
+    "atr14": 19.89,
+    "atr_pct": 3.91,
+    "ext_vs_21ema_pct": 10.95,
+    "pct_from_52w_high": -1.05,
+    "hi52": 513.68,
+    "low10": 420.49,
+    "low20": 386.45,
+    "rs_1m_pct": 36.61,
+    "rs_3m_pct": 35.35,
+    "vol_ratio_last": 0.52,
+    "up_days_high_vol_20": 5,
+    "down_days_high_vol_20": 3,
+    "avg_dollar_volume": 3893305107.0,
+    "above_all_emas": true,
+    "setup": "extended",
+    "post_earnings": null,
+    "stop": 415.52,
+    "stop_pct": 18.25,
+    "t1": 548.07,
+    "t2": 587.85,
+    "ret_1m_pct": 38.59,
+    "ret_3m_pct": 30.87,
+    "t2_source": "4xATR",
+    "rr_t1": 0.43,
+    "rr_t2": 0.86,
+    "expected_rr": 0.65,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-02-16",
+    "last": "2026-11-18",
+    "surprise": {
+     "eps_estimate": 0.97,
+     "eps_actual": 1.05,
+     "surprise_pct": 8.21
+    },
+    "inside_window": false,
+    "days_to_next": 35
+   },
+   "expected_rr": 0.65,
+   "stop": 415.52,
+   "stop_pct": 18.25,
+   "t1": 548.07,
+   "t2": 587.85,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 417478508544,
+    "forwardPE": 103.181274,
+    "revenueGrowth": 0.392,
+    "profitMargins": 0.03654,
+    "debtToEquity": 9.461,
+    "targetMedianPrice": 434.0,
+    "recommendationMean": 1.64912,
+    "heldPercentInstitutions": 0.84352994
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:37+00:00"
+  },
+  {
+   "symbol": "NUE",
+   "name": "Nucor Corporation",
+   "sector": "Materials",
+   "price": 283.52,
+   "setup": "extended",
+   "score": 63.0,
+   "factors": {
+    "regime": 50,
+    "business_quality": 60,
+    "financial_strength": 85,
+    "growth": 90,
+    "moat": 62,
+    "valuation": 50,
+    "technical": 85.0,
+    "catalyst": 55,
+    "institutional": 85,
+    "liquidity": 85,
+    "reward_risk": 31.0
+   },
+   "penalties": [
+    [
+     "extended above 21 EMA",
+     5
+    ]
+   ],
+   "notes": [
+    "Materials is a lagging sector",
+    "above 21/48/200 EMA",
+    "RS 3m +24.4% vs SPY",
+    "extended 7.3% above 21 EMA",
+    "within 3% of 52-week high",
+    "accumulation: more high-volume up days"
+   ],
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.4 is below the 2.0 minimum at a 16.6% stop",
+    "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
+   ],
+   "decision": "REJECT",
+   "reasons": [
+    "no actionable setup (extended)",
+    "reward:risk 0.44 < 2.0",
+    "score 63.0 below 65"
+   ],
+   "tech": {
+    "symbol": "NUE",
+    "as_of": "2026-12-29",
+    "price": 283.52,
+    "ema21": 264.27,
+    "ema48": 259.92,
+    "ema200": 238.76,
+    "ema21_slope_5d": 7.72,
+    "atr14": 7.78,
+    "atr_pct": 2.74,
+    "ext_vs_21ema_pct": 7.29,
+    "pct_from_52w_high": -1.45,
+    "hi52": 287.7,
+    "low10": 238.51,
+    "low20": 238.51,
+    "rs_1m_pct": 8.85,
+    "rs_3m_pct": 24.42,
+    "vol_ratio_last": 0.33,
+    "up_days_high_vol_20": 5,
+    "down_days_high_vol_20": 2,
+    "avg_dollar_volume": 431540105.0,
+    "above_all_emas": true,
+    "setup": "extended",
+    "post_earnings": null,
+    "stop": 236.57,
+    "stop_pct": 16.56,
+    "t1": 299.08,
+    "t2": 309.5,
+    "ret_1m_pct": 10.43,
+    "ret_3m_pct": 20.3,
+    "t2_source": "analyst_median_target",
+    "rr_t1": 0.33,
+    "rr_t2": 0.55,
+    "expected_rr": 0.44,
+    "data_quality": "ok"
+   },
+   "earnings": {
+    "next": "2027-01-27",
+    "last": "2026-10-26",
+    "surprise": {
+     "eps_estimate": 5.83,
+     "eps_actual": 5.8,
+     "surprise_pct": -0.48
+    },
+    "inside_window": false,
+    "days_to_next": 21
+   },
+   "expected_rr": 0.44,
+   "stop": 236.57,
+   "stop_pct": 16.56,
+   "t1": 299.08,
+   "t2": 309.5,
+   "data_quality": "ok",
+   "fund": {
+    "marketCap": 63776169984,
+    "forwardPE": 11.264499,
+    "revenueGrowth": 0.32,
+    "profitMargins": 0.092609994,
+    "debtToEquity": 29.443,
+    "targetMedianPrice": 309.5,
+    "recommendationMean": 1.47059,
+    "heldPercentInstitutions": 0.81568
+   },
+   "evaluated_at_utc": "2026-12-29T20:37:47+00:00"
+  },
+  {
+   "symbol": "ZS",
+   "name": "Zscaler, Inc.",
+   "sector": "Technology",
+   "price": 293.14,
+   "setup": "extended",
+   "score": 59.2,
+   "factors": {
+    "regime": 75,
+    "business_quality": 35,
+    "financial_strength": 75,
+    "growth": 75,
+    "moat": 62,
+    "valuation": 35,
+    "technical": 80.0,
+    "catalyst": 60,
+    "institutional": 75,
+    "liquidity": 95,
+    "reward_risk": 36.75
+   },
+   "penalties": [
+    [
+     "extended above 21 EMA",
+     5
+    ]
+   ],
+   "notes": [
+    "Technology is a leading sector",
+    "analyst median target is below price",
+    "above 21/48/200 EMA",
+    "RS 3m +52.9% vs SPY",
+    "extended 8.3% above 21 EMA",
+    "accumulation: more high-volume up days"
+   ],
+   "bear_case": [
+    "Penalty: extended above 21 EMA",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 16.5% stop",
     "Valuation offers little cushion if growth disappoints",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
    "decision": "REJECT",
    "reasons": [
     "no actionable setup (extended)",
-    "reward:risk 0.86 < 2.0",
-    "score 59.6 below 65"
+    "reward:risk 0.67 < 2.0",
+    "score 59.2 below 65"
    ],
    "tech": {
     "symbol": "ZS",
-    "as_of": "2026-12-24",
-    "price": 289.42,
-    "ema21": 266.34,
-    "ema48": 245.6,
-    "ema200": 203.52,
-    "ema21_slope_5d": 12.14,
-    "atr14": 14.33,
-    "atr_pct": 4.95,
-    "ext_vs_21ema_pct": 8.66,
-    "pct_from_52w_high": -6.51,
+    "as_of": "2026-12-29",
+    "price": 293.14,
+    "ema21": 270.72,
+    "ema48": 249.27,
+    "ema200": 205.07,
+    "ema21_slope_5d": 11.11,
+    "atr14": 12.06,
+    "atr_pct": 4.11,
+    "ext_vs_21ema_pct": 8.28,
+    "pct_from_52w_high": -5.31,
     "hi52": 309.58,
     "low10": 247.71,
-    "low20": 227.04,
-    "rs_1m_pct": 20.94,
-    "rs_3m_pct": 55.71,
-    "vol_ratio_last": 0.19,
-    "up_days_high_vol_20": 4,
+    "low20": 246.24,
+    "rs_1m_pct": 20.65,
+    "rs_3m_pct": 52.85,
+    "vol_ratio_last": 0.26,
+    "up_days_high_vol_20": 3,
     "down_days_high_vol_20": 1,
-    "avg_dollar_volume": 858247844.0,
+    "avg_dollar_volume": 845371831.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 244.13,
-    "stop_pct": 15.65,
+    "stop": 244.69,
+    "stop_pct": 16.53,
     "t1": 309.58,
-    "t2": 346.73,
-    "ret_1m_pct": 24.95,
-    "ret_3m_pct": 49.92,
+    "t2": 341.39,
+    "ret_1m_pct": 22.4,
+    "ret_3m_pct": 47.79,
     "t2_source": "4xATR",
-    "rr_t1": 0.45,
-    "rr_t2": 1.27,
-    "expected_rr": 0.86,
+    "rr_t1": 0.34,
+    "rr_t2": 1.0,
+    "expected_rr": 0.67,
     "data_quality": "ok"
    },
    "earnings": {
@@ -5714,31 +6093,31 @@
      "surprise_pct": 5.94
     },
     "inside_window": false,
-    "days_to_next": 44
+    "days_to_next": 42
    },
-   "expected_rr": 0.86,
-   "stop": 244.13,
-   "stop_pct": 15.65,
+   "expected_rr": 0.67,
+   "stop": 244.69,
+   "stop_pct": 16.53,
    "t1": 309.58,
-   "t2": 346.73,
+   "t2": 341.39,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 47502131200,
-    "forwardPE": 50.86736,
+    "marketCap": 48112689152,
+    "forwardPE": 51.532223,
     "revenueGrowth": 0.205,
     "profitMargins": -0.02248,
     "debtToEquity": 66.734,
     "targetMedianPrice": 260.0,
     "recommendationMean": 2.2093,
-    "heldPercentInstitutions": 0.54464
+    "heldPercentInstitutions": 0.54557
    },
-   "evaluated_at_utc": "2026-12-25T19:11:24+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:37+00:00"
   },
   {
    "symbol": "NET",
    "name": "Cloudflare, Inc.",
    "sector": "Technology",
-   "price": 396.92,
+   "price": 397.61,
    "setup": "extended",
    "score": 57.3,
    "factors": {
@@ -5768,15 +6147,15 @@
     "Technology is a leading sector",
     "analyst median target is below price",
     "above 21/48/200 EMA",
-    "RS 3m +18.1% vs SPY",
-    "extended 11.9% above 21 EMA",
+    "RS 3m +16.7% vs SPY",
+    "extended 9.8% above 21 EMA",
     "within 3% of 52-week high",
     "accumulation: more high-volume up days"
    ],
    "bear_case": [
     "Penalty: extended above 21 EMA",
     "Penalty: high volatility (ATR > 5% of price)",
-    "Reward:risk 0.7 is below the 2.0 minimum at a 25.0% stop",
+    "Reward:risk 0.7 is below the 2.0 minimum at a 22.6% stop",
     "Valuation offers little cushion if growth disappoints",
     "Chasing an extended move invites a sharp mean reversion to the 21 EMA"
    ],
@@ -5788,37 +6167,37 @@
    ],
    "tech": {
     "symbol": "NET",
-    "as_of": "2026-12-24",
-    "price": 396.92,
-    "ema21": 354.84,
-    "ema48": 334.55,
-    "ema200": 285.78,
-    "ema21_slope_5d": 22.38,
-    "atr14": 23.73,
-    "atr_pct": 5.98,
-    "ext_vs_21ema_pct": 11.86,
-    "pct_from_52w_high": -0.85,
-    "hi52": 400.31,
-    "low10": 303.64,
-    "low20": 282.0,
-    "rs_1m_pct": 33.72,
-    "rs_3m_pct": 18.12,
-    "vol_ratio_last": 0.24,
+    "as_of": "2026-12-29",
+    "price": 397.61,
+    "ema21": 361.95,
+    "ema48": 339.45,
+    "ema200": 287.82,
+    "ema21_slope_5d": 20.03,
+    "atr14": 21.7,
+    "atr_pct": 5.46,
+    "ext_vs_21ema_pct": 9.85,
+    "pct_from_52w_high": -1.4,
+    "hi52": 403.26,
+    "low10": 313.37,
+    "low20": 303.64,
+    "rs_1m_pct": 32.06,
+    "rs_3m_pct": 16.74,
+    "vol_ratio_last": 0.32,
     "up_days_high_vol_20": 7,
     "down_days_high_vol_20": 3,
-    "avg_dollar_volume": 1958348571.0,
+    "avg_dollar_volume": 1919168768.0,
     "above_all_emas": true,
     "setup": "extended",
     "post_earnings": null,
-    "stop": 297.71,
-    "stop_pct": 24.99,
-    "t1": 444.38,
-    "t2": 491.84,
-    "ret_1m_pct": 38.16,
-    "ret_3m_pct": 13.72,
+    "stop": 307.94,
+    "stop_pct": 22.55,
+    "t1": 441.01,
+    "t2": 484.42,
+    "ret_1m_pct": 33.97,
+    "ret_3m_pct": 12.87,
     "t2_source": "4xATR",
     "rr_t1": 0.48,
-    "rr_t2": 0.96,
+    "rr_t2": 0.97,
     "expected_rr": 0.72,
     "data_quality": "ok"
    },
@@ -5831,25 +6210,25 @@
      "surprise_pct": 11.03
     },
     "inside_window": false,
-    "days_to_next": 32
+    "days_to_next": 30
    },
    "expected_rr": 0.72,
-   "stop": 297.71,
-   "stop_pct": 24.99,
-   "t1": 444.38,
-   "t2": 491.84,
+   "stop": 307.94,
+   "stop_pct": 22.55,
+   "t1": 441.01,
+   "t2": 484.42,
    "data_quality": "ok",
    "fund": {
-    "marketCap": 142253064192,
-    "forwardPE": 204.46725,
+    "marketCap": 142548729856,
+    "forwardPE": 212.80482,
     "revenueGrowth": 0.392,
     "profitMargins": -0.087469995,
     "debtToEquity": 321.372,
     "targetMedianPrice": 389.0,
     "recommendationMean": 1.80556,
-    "heldPercentInstitutions": 0.90102994
+    "heldPercentInstitutions": 0.90101
    },
-   "evaluated_at_utc": "2026-12-25T19:11:27+00:00"
+   "evaluated_at_utc": "2026-12-29T20:37:40+00:00"
   }
  ]
 }
